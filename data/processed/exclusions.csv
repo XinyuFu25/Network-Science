@@ -1,0 +1,634 @@
+symbol,base,reason,detail
+CVCUSDT,CVC,halted_over_3_days,153 days from 2022-12-10
+FTTUSDT,FTT,halted_over_3_days,310 days from 2022-11-16
+STRAXUSDT,STRAX,halted_over_3_days,7 days from 2024-03-21
+1INCHDOWNUSDT,1INCHDOWN,leveraged_token,
+1INCHUPUSDT,1INCHUP,leveraged_token,
+AAVEDOWNUSDT,AAVEDOWN,leveraged_token,
+AAVEUPUSDT,AAVEUP,leveraged_token,
+ADADOWNUSDT,ADADOWN,leveraged_token,
+ADAUPUSDT,ADAUP,leveraged_token,
+BCHDOWNUSDT,BCHDOWN,leveraged_token,
+BCHUPUSDT,BCHUP,leveraged_token,
+BEARUSDT,BEAR,leveraged_token,
+BNBBEARUSDT,BNBBEAR,leveraged_token,
+BNBBULLUSDT,BNBBULL,leveraged_token,
+BNBDOWNUSDT,BNBDOWN,leveraged_token,
+BNBUPUSDT,BNBUP,leveraged_token,
+BTCDOWNUSDT,BTCDOWN,leveraged_token,
+BTCUPUSDT,BTCUP,leveraged_token,
+BULLUSDT,BULL,leveraged_token,
+DOTDOWNUSDT,DOTDOWN,leveraged_token,
+DOTUPUSDT,DOTUP,leveraged_token,
+EOSBEARUSDT,EOSBEAR,leveraged_token,
+EOSBULLUSDT,EOSBULL,leveraged_token,
+EOSDOWNUSDT,EOSDOWN,leveraged_token,
+EOSUPUSDT,EOSUP,leveraged_token,
+ETHBEARUSDT,ETHBEAR,leveraged_token,
+ETHBULLUSDT,ETHBULL,leveraged_token,
+ETHDOWNUSDT,ETHDOWN,leveraged_token,
+ETHUPUSDT,ETHUP,leveraged_token,
+FILDOWNUSDT,FILDOWN,leveraged_token,
+FILUPUSDT,FILUP,leveraged_token,
+LINKDOWNUSDT,LINKDOWN,leveraged_token,
+LINKUPUSDT,LINKUP,leveraged_token,
+LTCDOWNUSDT,LTCDOWN,leveraged_token,
+LTCUPUSDT,LTCUP,leveraged_token,
+SUSHIDOWNUSDT,SUSHIDOWN,leveraged_token,
+SUSHIUPUSDT,SUSHIUP,leveraged_token,
+SXPDOWNUSDT,SXPDOWN,leveraged_token,
+SXPUPUSDT,SXPUP,leveraged_token,
+TRXDOWNUSDT,TRXDOWN,leveraged_token,
+TRXUPUSDT,TRXUP,leveraged_token,
+UNIDOWNUSDT,UNIDOWN,leveraged_token,
+UNIUPUSDT,UNIUP,leveraged_token,
+XLMDOWNUSDT,XLMDOWN,leveraged_token,
+XLMUPUSDT,XLMUP,leveraged_token,
+XRPBEARUSDT,XRPBEAR,leveraged_token,
+XRPBULLUSDT,XRPBULL,leveraged_token,
+XRPDOWNUSDT,XRPDOWN,leveraged_token,
+XRPUPUSDT,XRPUP,leveraged_token,
+XTZDOWNUSDT,XTZDOWN,leveraged_token,
+XTZUPUSDT,XTZUP,leveraged_token,
+YFIDOWNUSDT,YFIDOWN,leveraged_token,
+YFIUPUSDT,YFIUP,leveraged_token,
+LUNAUSDT,LUNA,manual,"ticker reused after the May-2022 Terra collapse (old LUNA renamed LUNC, LUNAUSDT relisted for Terra 2.0)"
+AAOIBUSDT,AAOIB,no_data_in_window,
+AAPLBUSDT,AAPLB,no_data_in_window,
+ADBEBUSDT,ADBEB,no_data_in_window,
+AEROUSDT,AERO,no_data_in_window,
+AGPUBUSDT,AGPUB,no_data_in_window,
+AIGENSYNUSDT,AIGENSYN,no_data_in_window,
+ALABBUSDT,ALABB,no_data_in_window,
+ALLOUSDT,ALLO,no_data_in_window,
+AMATBUSDT,AMATB,no_data_in_window,
+AMCBUSDT,AMCB,no_data_in_window,
+AMDBUSDT,AMDB,no_data_in_window,
+AMZNBUSDT,AMZNB,no_data_in_window,
+APPBUSDT,APPB,no_data_in_window,
+ARMBUSDT,ARMB,no_data_in_window,
+ASMLBUSDT,ASMLB,no_data_in_window,
+ASTSBUSDT,ASTSB,no_data_in_window,
+ATUSDT,AT,no_data_in_window,
+AVGOBUSDT,AVGOB,no_data_in_window,
+AXTIBUSDT,AXTIB,no_data_in_window,
+BABABUSDT,BABAB,no_data_in_window,
+BANKUSDT,BANK,no_data_in_window,
+BBBUSDT,BBB,no_data_in_window,
+BCCUSDT,BCC,no_data_in_window,
+BCHABCUSDT,BCHABC,no_data_in_window,
+BCHSVUSDT,BCHSV,no_data_in_window,
+BEBUSDT,BEB,no_data_in_window,
+BKRWUSDT,BKRW,no_data_in_window,
+BMNRBUSDT,BMNRB,no_data_in_window,
+BNCBUSDT,BNCB,no_data_in_window,
+BOTBUSDT,BOTB,no_data_in_window,
+BREVUSDT,BREV,no_data_in_window,
+BRKBBUSDT,BRKBB,no_data_in_window,
+BSPBUSDT,BSPB,no_data_in_window,
+CBRSBUSDT,CBRSB,no_data_in_window,
+CFGUSDT,CFG,no_data_in_window,
+CHIPUSDT,CHIP,no_data_in_window,
+COHRBUSDT,COHRB,no_data_in_window,
+COINBUSDT,COINB,no_data_in_window,
+CRCLBUSDT,CRCLB,no_data_in_window,
+CRDOBUSDT,CRDOB,no_data_in_window,
+CRMBUSDT,CRMB,no_data_in_window,
+CRWDBUSDT,CRWDB,no_data_in_window,
+CRWVBUSDT,CRWVB,no_data_in_window,
+CYPHBUSDT,CYPHB,no_data_in_window,
+DELLBUSDT,DELLB,no_data_in_window,
+DJTBUSDT,DJTB,no_data_in_window,
+DRAMBUSDT,DRAMB,no_data_in_window,
+ERDUSDT,ERD,no_data_in_window,
+ESPUSDT,ESP,no_data_in_window,
+EWJBUSDT,EWJB,no_data_in_window,
+EWTBUSDT,EWTB,no_data_in_window,
+EWYBUSDT,EWYB,no_data_in_window,
+EWZBUSDT,EWZB,no_data_in_window,
+EWZSBUSDT,EWZSB,no_data_in_window,
+FLNCBUSDT,FLNCB,no_data_in_window,
+FOGOUSDT,FOGO,no_data_in_window,
+FWDIBUSDT,FWDIB,no_data_in_window,
+GENIUSUSDT,GENIUS,no_data_in_window,
+GEVBUSDT,GEVB,no_data_in_window,
+GLWBUSDT,GLWB,no_data_in_window,
+GMEBUSDT,GMEB,no_data_in_window,
+GOOGLBUSDT,GOOGLB,no_data_in_window,
+GPROBUSDT,GPROB,no_data_in_window,
+GRAMUSDT,GRAM,no_data_in_window,
+GSBUSDT,GSB,no_data_in_window,
+HCUSDT,HC,no_data_in_window,
+HIMSBUSDT,HIMSB,no_data_in_window,
+HOODBUSDT,HOODB,no_data_in_window,
+HPEBUSDT,HPEB,no_data_in_window,
+HYPEUSDT,HYPE,no_data_in_window,
+IBMBUSDT,IBMB,no_data_in_window,
+INTCBUSDT,INTCB,no_data_in_window,
+INTWBUSDT,INTWB,no_data_in_window,
+IRENBUSDT,IRENB,no_data_in_window,
+IWMBUSDT,IWMB,no_data_in_window,
+JPMBUSDT,JPMB,no_data_in_window,
+KATUSDT,KAT,no_data_in_window,
+KGSTUSDT,KGST,no_data_in_window,
+KITEUSDT,KITE,no_data_in_window,
+KORUBUSDT,KORUB,no_data_in_window,
+KSTRBUSDT,KSTRB,no_data_in_window,
+LENDUSDT,LEND,no_data_in_window,
+LITEBUSDT,LITEB,no_data_in_window,
+LLYBUSDT,LLYB,no_data_in_window,
+MANTRAUSDT,MANTRA,no_data_in_window,
+MARSCOINUSDT,MARSCOIN,no_data_in_window,
+MCOUSDT,MCO,no_data_in_window,
+MDBBUSDT,MDBB,no_data_in_window,
+MEGAUSDT,MEGA,no_data_in_window,
+MELIBUSDT,MELIB,no_data_in_window,
+METABUSDT,METAB,no_data_in_window,
+METUSDT,MET,no_data_in_window,
+MMTUSDT,MMT,no_data_in_window,
+MRNABUSDT,MRNAB,no_data_in_window,
+MRVLBUSDT,MRVLB,no_data_in_window,
+MSFTBUSDT,MSFTB,no_data_in_window,
+MSTRBUSDT,MSTRB,no_data_in_window,
+MUBUSDT,MUB,no_data_in_window,
+MUUBUSDT,MUUB,no_data_in_window,
+MVLLBUSDT,MVLLB,no_data_in_window,
+NBISBUSDT,NBISB,no_data_in_window,
+NFLXBUSDT,NFLXB,no_data_in_window,
+NIGHTUSDT,NIGHT,no_data_in_window,
+NOKBUSDT,NOKB,no_data_in_window,
+NPXSUSDT,NPXS,no_data_in_window,
+NUBUSDT,NUB,no_data_in_window,
+NVDABUSDT,NVDAB,no_data_in_window,
+OPGUSDT,OPG,no_data_in_window,
+OPNUSDT,OPN,no_data_in_window,
+ORCLBUSDT,ORCLB,no_data_in_window,
+PDDBUSDT,PDDB,no_data_in_window,
+PENGBUSDT,PENGB,no_data_in_window,
+PLTRBUSDT,PLTRB,no_data_in_window,
+PYPLBUSDT,PYPLB,no_data_in_window,
+QCOMBUSDT,QCOMB,no_data_in_window,
+QNTBUSDT,QNTB,no_data_in_window,
+QQQBUSDT,QQQB,no_data_in_window,
+RDDTBUSDT,RDDTB,no_data_in_window,
+REUSDT,RE,no_data_in_window,
+RKLBBUSDT,RKLBB,no_data_in_window,
+ROBOUSDT,ROBO,no_data_in_window,
+RWUSDUSDT,RWUSD,no_data_in_window,
+SAPIENUSDT,SAPIEN,no_data_in_window,
+SECZBUSDT,SECZB,no_data_in_window,
+SENTUSDT,SENT,no_data_in_window,
+SHAZBUSDT,SHAZB,no_data_in_window,
+SKDDBUSDT,SKDDB,no_data_in_window,
+SKHYBUSDT,SKHYB,no_data_in_window,
+SKUUBUSDT,SKUUB,no_data_in_window,
+SMCIBUSDT,SMCIB,no_data_in_window,
+SMHBUSDT,SMHB,no_data_in_window,
+SNDKBUSDT,SNDKB,no_data_in_window,
+SNXXBUSDT,SNXXB,no_data_in_window,
+SOXLBUSDT,SOXLB,no_data_in_window,
+SOXSBUSDT,SOXSB,no_data_in_window,
+SPCXBUSDT,SPCXB,no_data_in_window,
+SPYBUSDT,SPYB,no_data_in_window,
+SQQQBUSDT,SQQQB,no_data_in_window,
+STORMUSDT,STORM,no_data_in_window,
+STRATUSDT,STRAT,no_data_in_window,
+STXBUSDT,STXB,no_data_in_window,
+TMFBUSDT,TMFB,no_data_in_window,
+TQQQBUSDT,TQQQB,no_data_in_window,
+TSLABUSDT,TSLAB,no_data_in_window,
+TSMBUSDT,TSMB,no_data_in_window,
+USARBUSDT,USARB,no_data_in_window,
+USDEBUSDT,USDEB,no_data_in_window,
+UUSDT,U,no_data_in_window,
+UVXYBUSDT,UVXYB,no_data_in_window,
+VENUSDT,VEN,no_data_in_window,
+VSTBUSDT,VSTB,no_data_in_window,
+WDCBUSDT,WDCB,no_data_in_window,
+WENBUSDT,WENB,no_data_in_window,
+XZCUSDT,XZC,no_data_in_window,
+ZAMAUSDT,ZAMA,no_data_in_window,
+ZKPUSDT,ZKP,no_data_in_window,
+ZMBUSDT,ZMB,no_data_in_window,
+币安人生USDT,币安人生,no_data_in_window,
+牛来USDT,牛来,no_data_in_window,
+0GUSDT,0G,not_trading_at_start,first candle 2025-09-22
+1000CATUSDT,1000CAT,not_trading_at_start,first candle 2024-12-17
+1000CHEEMSUSDT,1000CHEEMS,not_trading_at_start,first candle 2025-02-09
+1000SATSUSDT,1000SATS,not_trading_at_start,first candle 2023-12-12
+1MBABYDOGEUSDT,1MBABYDOGE,not_trading_at_start,first candle 2024-09-16
+2ZUSDT,2Z,not_trading_at_start,first candle 2025-10-02
+A2ZUSDT,A2Z,not_trading_at_start,first candle 2025-07-30
+ACAUSDT,ACA,not_trading_at_start,first candle 2022-01-25
+ACEUSDT,ACE,not_trading_at_start,first candle 2023-12-18
+ACHUSDT,ACH,not_trading_at_start,first candle 2022-01-10
+ACTUSDT,ACT,not_trading_at_start,first candle 2024-11-11
+ACXUSDT,ACX,not_trading_at_start,first candle 2024-12-06
+ADXUSDT,ADX,not_trading_at_start,first candle 2021-10-29
+AERGOUSDT,AERGO,not_trading_at_start,first candle 2023-05-05
+AEVOUSDT,AEVO,not_trading_at_start,first candle 2024-03-13
+AGIXUSDT,AGIX,not_trading_at_start,first candle 2023-02-17
+AGLDUSDT,AGLD,not_trading_at_start,first candle 2021-10-05
+AIUSDT,AI,not_trading_at_start,first candle 2024-01-04
+AIXBTUSDT,AIXBT,not_trading_at_start,first candle 2025-01-10
+ALCXUSDT,ALCX,not_trading_at_start,first candle 2021-11-30
+ALPACAUSDT,ALPACA,not_trading_at_start,first candle 2021-08-11
+ALPINEUSDT,ALPINE,not_trading_at_start,first candle 2022-02-21
+ALTUSDT,ALT,not_trading_at_start,first candle 2024-01-25
+AMBUSDT,AMB,not_trading_at_start,first candle 2023-03-03
+AMPUSDT,AMP,not_trading_at_start,first candle 2021-11-23
+ANCUSDT,ANC,not_trading_at_start,first candle 2022-01-25
+ANIMEUSDT,ANIME,not_trading_at_start,first candle 2025-01-23
+ANYUSDT,ANY,not_trading_at_start,first candle 2021-12-04
+APEUSDT,APE,not_trading_at_start,first candle 2022-03-17
+API3USDT,API3,not_trading_at_start,first candle 2022-01-21
+APTUSDT,APT,not_trading_at_start,first candle 2022-10-19
+ARBUSDT,ARB,not_trading_at_start,first candle 2023-03-23
+ARKMUSDT,ARKM,not_trading_at_start,first candle 2023-07-18
+ARKUSDT,ARK,not_trading_at_start,first candle 2023-09-22
+ASTERUSDT,ASTER,not_trading_at_start,first candle 2025-10-06
+ASTRUSDT,ASTR,not_trading_at_start,first candle 2022-02-28
+ASTUSDT,AST,not_trading_at_start,first candle 2023-05-19
+AUCTIONUSDT,AUCTION,not_trading_at_start,first candle 2021-10-29
+AUSDT,A,not_trading_at_start,first candle 2025-05-28
+AVNTUSDT,AVNT,not_trading_at_start,first candle 2025-09-15
+AWEUSDT,AWE,not_trading_at_start,first candle 2025-05-21
+AXLUSDT,AXL,not_trading_at_start,first candle 2024-03-01
+BABYUSDT,BABY,not_trading_at_start,first candle 2025-04-10
+BANANAS31USDT,BANANAS31,not_trading_at_start,first candle 2025-03-27
+BANANAUSDT,BANANA,not_trading_at_start,first candle 2024-07-20
+BARDUSDT,BARD,not_trading_at_start,first candle 2025-09-18
+BBUSDT,BB,not_trading_at_start,first candle 2024-05-13
+BEAMXUSDT,BEAMX,not_trading_at_start,first candle 2023-11-14
+BERAUSDT,BERA,not_trading_at_start,first candle 2025-02-06
+BETAUSDT,BETA,not_trading_at_start,first candle 2021-10-08
+BICOUSDT,BICO,not_trading_at_start,first candle 2021-12-09
+BIFIUSDT,BIFI,not_trading_at_start,first candle 2022-04-01
+BIGTIMEUSDT,BIGTIME,not_trading_at_start,first candle 2025-04-11
+BIOUSDT,BIO,not_trading_at_start,first candle 2025-01-03
+BLURUSDT,BLUR,not_trading_at_start,first candle 2023-11-24
+BMTUSDT,BMT,not_trading_at_start,first candle 2025-03-18
+BNXUSDT,BNX,not_trading_at_start,first candle 2021-11-04
+BOMEUSDT,BOME,not_trading_at_start,first candle 2024-03-16
+BONDUSDT,BOND,not_trading_at_start,first candle 2021-07-05
+BONKUSDT,BONK,not_trading_at_start,first candle 2023-12-15
+BROCCOLI714USDT,BROCCOLI714,not_trading_at_start,first candle 2025-03-27
+BSWUSDT,BSW,not_trading_at_start,first candle 2022-03-21
+BTTCUSDT,BTTC,not_trading_at_start,first candle 2022-01-25
+C98USDT,C98,not_trading_at_start,first candle 2021-07-23
+CATIUSDT,CATI,not_trading_at_start,first candle 2024-09-20
+CETUSUSDT,CETUS,not_trading_at_start,first candle 2024-11-06
+CGPTUSDT,CGPT,not_trading_at_start,first candle 2025-01-10
+CHESSUSDT,CHESS,not_trading_at_start,first candle 2021-10-22
+CITYUSDT,CITY,not_trading_at_start,first candle 2021-11-10
+CLVUSDT,CLV,not_trading_at_start,first candle 2021-07-29
+COMBOUSDT,COMBO,not_trading_at_start,first candle 2023-06-02
+COOKIEUSDT,COOKIE,not_trading_at_start,first candle 2025-01-10
+COWUSDT,COW,not_trading_at_start,first candle 2024-11-06
+CREAMUSDT,CREAM,not_trading_at_start,first candle 2023-09-22
+CUSDT,C,not_trading_at_start,first candle 2025-07-18
+CVPUSDT,CVP,not_trading_at_start,first candle 2021-10-04
+CVXUSDT,CVX,not_trading_at_start,first candle 2021-12-23
+CYBERUSDT,CYBER,not_trading_at_start,first candle 2023-08-15
+DARUSDT,DAR,not_trading_at_start,first candle 2021-11-04
+DEXEUSDT,DEXE,not_trading_at_start,first candle 2021-07-23
+DFUSDT,DF,not_trading_at_start,first candle 2021-09-24
+DOGSUSDT,DOGS,not_trading_at_start,first candle 2024-08-26
+DOLOUSDT,DOLO,not_trading_at_start,first candle 2025-08-27
+DUSDT,D,not_trading_at_start,first candle 2025-01-09
+DYDXUSDT,DYDX,not_trading_at_start,first candle 2021-09-09
+DYMUSDT,DYM,not_trading_at_start,first candle 2024-02-06
+EDENUSDT,EDEN,not_trading_at_start,first candle 2025-09-30
+EDUUSDT,EDU,not_trading_at_start,first candle 2023-04-28
+EIGENUSDT,EIGEN,not_trading_at_start,first candle 2024-10-01
+ELFUSDT,ELF,not_trading_at_start,first candle 2021-09-08
+ENAUSDT,ENA,not_trading_at_start,first candle 2024-04-02
+ENSOUSDT,ENSO,not_trading_at_start,first candle 2025-10-14
+ENSUSDT,ENS,not_trading_at_start,first candle 2021-11-10
+EPICUSDT,EPIC,not_trading_at_start,first candle 2025-03-13
+EPXUSDT,EPX,not_trading_at_start,first candle 2022-05-23
+ERAUSDT,ERA,not_trading_at_start,first candle 2025-07-17
+ETHFIUSDT,ETHFI,not_trading_at_start,first candle 2024-03-18
+EULUSDT,EUL,not_trading_at_start,first candle 2025-10-13
+FARMUSDT,FARM,not_trading_at_start,first candle 2021-08-11
+FFUSDT,FF,not_trading_at_start,first candle 2025-09-29
+FIDAUSDT,FIDA,not_trading_at_start,first candle 2021-09-30
+FLOKIUSDT,FLOKI,not_trading_at_start,first candle 2023-05-05
+FLOWUSDT,FLOW,not_trading_at_start,first candle 2021-07-30
+FLUXUSDT,FLUX,not_trading_at_start,first candle 2021-12-10
+FORMUSDT,FORM,not_trading_at_start,first candle 2025-03-19
+FORUSDT,FOR,not_trading_at_start,first candle 2021-08-20
+FRONTUSDT,FRONT,not_trading_at_start,first candle 2021-10-04
+FUSDT,F,not_trading_at_start,first candle 2025-10-25
+FXSUSDT,FXS,not_trading_at_start,first candle 2021-12-10
+GALAUSDT,GALA,not_trading_at_start,first candle 2021-09-13
+GALUSDT,GAL,not_trading_at_start,first candle 2022-05-05
+GASUSDT,GAS,not_trading_at_start,first candle 2023-03-17
+GFTUSDT,GFT,not_trading_at_start,first candle 2023-09-22
+GHSTUSDT,GHST,not_trading_at_start,first candle 2021-08-20
+GIGGLEUSDT,GIGGLE,not_trading_at_start,first candle 2025-10-25
+GLMRUSDT,GLMR,not_trading_at_start,first candle 2022-01-11
+GLMUSDT,GLM,not_trading_at_start,first candle 2023-03-17
+GMTUSDT,GMT,not_trading_at_start,first candle 2022-03-09
+GMXUSDT,GMX,not_trading_at_start,first candle 2022-10-05
+GNOUSDT,GNO,not_trading_at_start,first candle 2021-08-30
+GNSUSDT,GNS,not_trading_at_start,first candle 2023-02-17
+GPSUSDT,GPS,not_trading_at_start,first candle 2025-03-04
+GUNUSDT,GUN,not_trading_at_start,first candle 2025-03-31
+GUSDT,G,not_trading_at_start,first candle 2024-07-19
+HAEDALUSDT,HAEDAL,not_trading_at_start,first candle 2025-05-21
+HEIUSDT,HEI,not_trading_at_start,first candle 2025-02-13
+HEMIUSDT,HEMI,not_trading_at_start,first candle 2025-09-23
+HFTUSDT,HFT,not_trading_at_start,first candle 2022-11-07
+HIFIUSDT,HIFI,not_trading_at_start,first candle 2023-01-12
+HIGHUSDT,HIGH,not_trading_at_start,first candle 2021-12-17
+HMSTRUSDT,HMSTR,not_trading_at_start,first candle 2024-09-26
+HOLOUSDT,HOLO,not_trading_at_start,first candle 2025-09-11
+HOMEUSDT,HOME,not_trading_at_start,first candle 2025-06-12
+HOOKUSDT,HOOK,not_trading_at_start,first candle 2022-12-01
+HUMAUSDT,HUMA,not_trading_at_start,first candle 2025-05-26
+HYPERUSDT,HYPER,not_trading_at_start,first candle 2025-04-22
+IDEXUSDT,IDEX,not_trading_at_start,first candle 2021-09-09
+IDUSDT,ID,not_trading_at_start,first candle 2023-03-22
+ILVUSDT,ILV,not_trading_at_start,first candle 2021-09-22
+IMXUSDT,IMX,not_trading_at_start,first candle 2022-01-10
+INITUSDT,INIT,not_trading_at_start,first candle 2025-04-24
+IOUSDT,IO,not_trading_at_start,first candle 2024-06-11
+IQUSDT,IQ,not_trading_at_start,first candle 2023-09-22
+JASMYUSDT,JASMY,not_trading_at_start,first candle 2021-11-22
+JOEUSDT,JOE,not_trading_at_start,first candle 2021-12-28
+JTOUSDT,JTO,not_trading_at_start,first candle 2023-12-07
+JUPUSDT,JUP,not_trading_at_start,first candle 2024-01-31
+KAIAUSDT,KAIA,not_trading_at_start,first candle 2024-10-31
+KAITOUSDT,KAITO,not_trading_at_start,first candle 2025-02-20
+KDAUSDT,KDA,not_trading_at_start,first candle 2022-03-11
+KERNELUSDT,KERNEL,not_trading_at_start,first candle 2025-04-14
+KMNOUSDT,KMNO,not_trading_at_start,first candle 2025-05-06
+KP3RUSDT,KP3R,not_trading_at_start,first candle 2021-11-12
+LAUSDT,LA,not_trading_at_start,first candle 2025-07-09
+LAYERUSDT,LAYER,not_trading_at_start,first candle 2025-02-11
+LAZIOUSDT,LAZIO,not_trading_at_start,first candle 2021-10-21
+LDOUSDT,LDO,not_trading_at_start,first candle 2022-05-09
+LEVERUSDT,LEVER,not_trading_at_start,first candle 2022-07-13
+LINEAUSDT,LINEA,not_trading_at_start,first candle 2025-09-10
+LISTAUSDT,LISTA,not_trading_at_start,first candle 2024-06-20
+LOKAUSDT,LOKA,not_trading_at_start,first candle 2022-01-20
+LOOMUSDT,LOOM,not_trading_at_start,first candle 2023-03-24
+LQTYUSDT,LQTY,not_trading_at_start,first candle 2023-02-28
+LUMIAUSDT,LUMIA,not_trading_at_start,first candle 2024-10-18
+LUNCUSDT,LUNC,not_trading_at_start,first candle 2022-09-09
+MAGICUSDT,MAGIC,not_trading_at_start,first candle 2022-12-12
+MANTAUSDT,MANTA,not_trading_at_start,first candle 2024-01-18
+MAVUSDT,MAV,not_trading_at_start,first candle 2023-06-28
+MBOXUSDT,MBOX,not_trading_at_start,first candle 2021-08-19
+MCUSDT,MC,not_trading_at_start,first candle 2021-12-02
+MEMEUSDT,MEME,not_trading_at_start,first candle 2023-11-03
+METISUSDT,METIS,not_trading_at_start,first candle 2024-03-11
+MEUSDT,ME,not_trading_at_start,first candle 2024-12-10
+MINAUSDT,MINA,not_trading_at_start,first candle 2021-08-10
+MIRAUSDT,MIRA,not_trading_at_start,first candle 2025-09-26
+MITOUSDT,MITO,not_trading_at_start,first candle 2025-08-29
+MLNUSDT,MLN,not_trading_at_start,first candle 2021-07-05
+MOBUSDT,MOB,not_trading_at_start,first candle 2022-04-29
+MORPHOUSDT,MORPHO,not_trading_at_start,first candle 2025-10-03
+MOVEUSDT,MOVE,not_trading_at_start,first candle 2024-12-09
+MOVRUSDT,MOVR,not_trading_at_start,first candle 2021-11-08
+MUBARAKUSDT,MUBARAK,not_trading_at_start,first candle 2025-03-27
+MULTIUSDT,MULTI,not_trading_at_start,first candle 2022-04-06
+NEBLUSDT,NEBL,not_trading_at_start,first candle 2022-10-14
+NEIROUSDT,NEIRO,not_trading_at_start,first candle 2024-09-16
+NEWTUSDT,NEWT,not_trading_at_start,first candle 2025-06-24
+NEXOUSDT,NEXO,not_trading_at_start,first candle 2022-04-29
+NFPUSDT,NFP,not_trading_at_start,first candle 2023-12-27
+NILUSDT,NIL,not_trading_at_start,first candle 2025-03-24
+NOMUSDT,NOM,not_trading_at_start,first candle 2025-10-01
+NOTUSDT,NOT,not_trading_at_start,first candle 2024-05-16
+NTRNUSDT,NTRN,not_trading_at_start,first candle 2023-10-10
+NXPCUSDT,NXPC,not_trading_at_start,first candle 2025-05-15
+OAXUSDT,OAX,not_trading_at_start,first candle 2023-03-24
+OMNIUSDT,OMNI,not_trading_at_start,first candle 2024-04-17
+ONDOUSDT,ONDO,not_trading_at_start,first candle 2025-04-11
+OOKIUSDT,OOKI,not_trading_at_start,first candle 2021-12-24
+OPENUSDT,OPEN,not_trading_at_start,first candle 2025-09-08
+OPUSDT,OP,not_trading_at_start,first candle 2022-06-01
+ORCAUSDT,ORCA,not_trading_at_start,first candle 2024-12-06
+ORDIUSDT,ORDI,not_trading_at_start,first candle 2023-11-07
+OSMOUSDT,OSMO,not_trading_at_start,first candle 2022-10-28
+PARTIUSDT,PARTI,not_trading_at_start,first candle 2025-03-25
+PDAUSDT,PDA,not_trading_at_start,first candle 2024-03-01
+PENDLEUSDT,PENDLE,not_trading_at_start,first candle 2023-07-03
+PENGUUSDT,PENGU,not_trading_at_start,first candle 2024-12-17
+PEOPLEUSDT,PEOPLE,not_trading_at_start,first candle 2021-12-23
+PEPEUSDT,PEPE,not_trading_at_start,first candle 2023-05-05
+PHBUSDT,PHB,not_trading_at_start,first candle 2022-11-18
+PIVXUSDT,PIVX,not_trading_at_start,first candle 2023-11-16
+PIXELUSDT,PIXEL,not_trading_at_start,first candle 2024-02-19
+PLAUSDT,PLA,not_trading_at_start,first candle 2021-11-23
+PLUMEUSDT,PLUME,not_trading_at_start,first candle 2025-08-18
+PNUTUSDT,PNUT,not_trading_at_start,first candle 2024-11-11
+POLUSDT,POL,not_trading_at_start,first candle 2024-09-13
+POLYUSDT,POLY,not_trading_at_start,first candle 2021-09-09
+POLYXUSDT,POLYX,not_trading_at_start,first candle 2022-10-17
+PORTALUSDT,PORTAL,not_trading_at_start,first candle 2024-02-29
+PORTOUSDT,PORTO,not_trading_at_start,first candle 2021-11-16
+POWRUSDT,POWR,not_trading_at_start,first candle 2021-11-17
+PROMUSDT,PROM,not_trading_at_start,first candle 2023-03-17
+PROSUSDT,PROS,not_trading_at_start,first candle 2023-01-27
+PROVEUSDT,PROVE,not_trading_at_start,first candle 2025-08-05
+PUMPUSDT,PUMP,not_trading_at_start,first candle 2025-09-11
+PYRUSDT,PYR,not_trading_at_start,first candle 2021-11-26
+PYTHUSDT,PYTH,not_trading_at_start,first candle 2024-02-02
+QIUSDT,QI,not_trading_at_start,first candle 2021-11-15
+QKCUSDT,QKC,not_trading_at_start,first candle 2023-03-17
+QNTUSDT,QNT,not_trading_at_start,first candle 2021-07-29
+QUICKUSDT,QUICK,not_trading_at_start,first candle 2021-08-13
+RADUSDT,RAD,not_trading_at_start,first candle 2021-10-07
+RAREUSDT,RARE,not_trading_at_start,first candle 2021-10-11
+RAYUSDT,RAY,not_trading_at_start,first candle 2021-08-10
+RDNTUSDT,RDNT,not_trading_at_start,first candle 2023-03-30
+REDUSDT,RED,not_trading_at_start,first candle 2025-02-28
+REIUSDT,REI,not_trading_at_start,first candle 2022-05-04
+RENDERUSDT,RENDER,not_trading_at_start,first candle 2024-07-26
+REQUSDT,REQ,not_trading_at_start,first candle 2021-08-20
+RESOLVUSDT,RESOLV,not_trading_at_start,first candle 2025-06-11
+REZUSDT,REZ,not_trading_at_start,first candle 2024-04-30
+RGTUSDT,RGT,not_trading_at_start,first candle 2021-11-05
+RNDRUSDT,RNDR,not_trading_at_start,first candle 2021-11-27
+RONINUSDT,RONIN,not_trading_at_start,first candle 2024-02-05
+RPLUSDT,RPL,not_trading_at_start,first candle 2023-01-18
+SAGAUSDT,SAGA,not_trading_at_start,first candle 2024-04-09
+SAHARAUSDT,SAHARA,not_trading_at_start,first candle 2025-06-26
+SANTOSUSDT,SANTOS,not_trading_at_start,first candle 2021-12-01
+SCRTUSDT,SCRT,not_trading_at_start,first candle 2022-01-21
+SCRUSDT,SCR,not_trading_at_start,first candle 2024-10-11
+SEIUSDT,SEI,not_trading_at_start,first candle 2023-08-15
+SHELLUSDT,SHELL,not_trading_at_start,first candle 2025-02-27
+SIGNUSDT,SIGN,not_trading_at_start,first candle 2025-04-28
+SKYUSDT,SKY,not_trading_at_start,first candle 2025-09-17
+SLFUSDT,SLF,not_trading_at_start,first candle 2024-08-30
+SNTUSDT,SNT,not_trading_at_start,first candle 2023-05-19
+SOLVUSDT,SOLV,not_trading_at_start,first candle 2025-01-17
+SOMIUSDT,SOMI,not_trading_at_start,first candle 2025-09-02
+SOPHUSDT,SOPH,not_trading_at_start,first candle 2025-05-28
+SPELLUSDT,SPELL,not_trading_at_start,first candle 2021-12-24
+SPKUSDT,SPK,not_trading_at_start,first candle 2025-06-17
+SSVUSDT,SSV,not_trading_at_start,first candle 2023-02-24
+STEEMUSDT,STEEM,not_trading_at_start,first candle 2022-04-22
+STGUSDT,STG,not_trading_at_start,first candle 2022-08-19
+STOUSDT,STO,not_trading_at_start,first candle 2025-05-02
+STRKUSDT,STRK,not_trading_at_start,first candle 2024-02-20
+SUIUSDT,SUI,not_trading_at_start,first candle 2023-05-03
+SUSDT,S,not_trading_at_start,first candle 2025-01-16
+SXTUSDT,SXT,not_trading_at_start,first candle 2025-05-08
+SYNUSDT,SYN,not_trading_at_start,first candle 2023-02-22
+SYRUPUSDT,SYRUP,not_trading_at_start,first candle 2025-05-06
+SYSUSDT,SYS,not_trading_at_start,first candle 2021-09-24
+TAOUSDT,TAO,not_trading_at_start,first candle 2024-04-11
+THEUSDT,THE,not_trading_at_start,first candle 2024-11-27
+TIAUSDT,TIA,not_trading_at_start,first candle 2023-10-31
+TNSRUSDT,TNSR,not_trading_at_start,first candle 2024-04-08
+TONUSDT,TON,not_trading_at_start,first candle 2024-08-08
+TOWNSUSDT,TOWNS,not_trading_at_start,first candle 2025-08-05
+TREEUSDT,TREE,not_trading_at_start,first candle 2025-07-29
+TRIBEUSDT,TRIBE,not_trading_at_start,first candle 2021-08-24
+TRUMPUSDT,TRUMP,not_trading_at_start,first candle 2025-01-19
+TSTUSDT,TST,not_trading_at_start,first candle 2025-02-09
+TURBOUSDT,TURBO,not_trading_at_start,first candle 2024-09-16
+TURTLEUSDT,TURTLE,not_trading_at_start,first candle 2025-10-22
+TUSDT,T,not_trading_at_start,first candle 2022-02-25
+TUTUSDT,TUT,not_trading_at_start,first candle 2025-03-27
+TVKUSDT,TVK,not_trading_at_start,first candle 2021-08-06
+UFTUSDT,UFT,not_trading_at_start,first candle 2023-03-17
+USUALUSDT,USUAL,not_trading_at_start,first candle 2024-11-19
+VANAUSDT,VANA,not_trading_at_start,first candle 2024-12-16
+VANRYUSDT,VANRY,not_trading_at_start,first candle 2023-12-01
+VELODROMEUSDT,VELODROME,not_trading_at_start,first candle 2024-12-13
+VGXUSDT,VGX,not_trading_at_start,first candle 2021-11-22
+VIBUSDT,VIB,not_trading_at_start,first candle 2023-02-24
+VICUSDT,VIC,not_trading_at_start,first candle 2023-11-24
+VIDTUSDT,VIDT,not_trading_at_start,first candle 2021-09-09
+VIRTUALUSDT,VIRTUAL,not_trading_at_start,first candle 2025-04-11
+VOXELUSDT,VOXEL,not_trading_at_start,first candle 2021-12-14
+WALUSDT,WAL,not_trading_at_start,first candle 2025-10-10
+WAXPUSDT,WAXP,not_trading_at_start,first candle 2021-08-23
+WCTUSDT,WCT,not_trading_at_start,first candle 2025-04-15
+WIFUSDT,WIF,not_trading_at_start,first candle 2024-03-05
+WLDUSDT,WLD,not_trading_at_start,first candle 2023-07-24
+WLFIUSDT,WLFI,not_trading_at_start,first candle 2025-09-01
+WOOUSDT,WOO,not_trading_at_start,first candle 2022-02-08
+WUSDT,W,not_trading_at_start,first candle 2024-04-03
+XAIUSDT,XAI,not_trading_at_start,first candle 2024-01-09
+XECUSDT,XEC,not_trading_at_start,first candle 2021-09-03
+XNOUSDT,XNO,not_trading_at_start,first candle 2022-01-28
+XPLUSDT,XPL,not_trading_at_start,first candle 2025-09-25
+YBUSDT,YB,not_trading_at_start,first candle 2025-10-15
+YGGUSDT,YGG,not_trading_at_start,first candle 2021-09-24
+ZBTUSDT,ZBT,not_trading_at_start,first candle 2025-10-17
+ZKCUSDT,ZKC,not_trading_at_start,first candle 2025-09-15
+ZKUSDT,ZK,not_trading_at_start,first candle 2024-06-17
+ZROUSDT,ZRO,not_trading_at_start,first candle 2024-06-20
+BETHUSDT,BETH,pegged_or_wrapped,
+BNSOLUSDT,BNSOL,pegged_or_wrapped,
+PAXGUSDT,PAXG,pegged_or_wrapped,
+WBETHUSDT,WBETH,pegged_or_wrapped,
+WBTCUSDT,WBTC,pegged_or_wrapped,
+XAUTUSDT,XAUT,pegged_or_wrapped,
+AEURUSDT,AEUR,stablecoin_or_fiat,
+AUDUSDT,AUD,stablecoin_or_fiat,
+BFUSDUSDT,BFUSD,stablecoin_or_fiat,
+BUSDUSDT,BUSD,stablecoin_or_fiat,
+DAIUSDT,DAI,stablecoin_or_fiat,
+EURIUSDT,EURI,stablecoin_or_fiat,
+EURUSDT,EUR,stablecoin_or_fiat,
+FDUSDUSDT,FDUSD,stablecoin_or_fiat,
+FRAXUSDT,FRAX,stablecoin_or_fiat,
+GBPUSDT,GBP,stablecoin_or_fiat,
+PAXUSDT,PAX,stablecoin_or_fiat,
+RLUSDUSDT,RLUSD,stablecoin_or_fiat,
+SUSDUSDT,SUSD,stablecoin_or_fiat,
+TUSDUSDT,TUSD,stablecoin_or_fiat,
+USD1USDT,USD1,stablecoin_or_fiat,
+USDCUSDT,USDC,stablecoin_or_fiat,
+USDEUSDT,USDE,stablecoin_or_fiat,
+USDPUSDT,USDP,stablecoin_or_fiat,
+USDSBUSDT,USDSB,stablecoin_or_fiat,
+USDSOLDUSDT,USDSOLD,stablecoin_or_fiat,
+USDSUSDT,USDS,stablecoin_or_fiat,
+USTCUSDT,USTC,stablecoin_or_fiat,
+USTUSDT,UST,stablecoin_or_fiat,
+XUSDUSDT,XUSD,stablecoin_or_fiat,
+AIONUSDT,AION,stopped_before_end,last candle 2023-02-27
+AKROUSDT,AKRO,stopped_before_end,last candle 2024-12-25
+ALPHAUSDT,ALPHA,stopped_before_end,last candle 2025-07-04
+ANTUSDT,ANT,stopped_before_end,last candle 2024-02-20
+AUTOUSDT,AUTO,stopped_before_end,last candle 2023-04-18
+BADGERUSDT,BADGER,stopped_before_end,last candle 2025-04-16
+BAKEUSDT,BAKE,stopped_before_end,last candle 2025-09-17
+BALUSDT,BAL,stopped_before_end,last candle 2025-04-16
+BEAMUSDT,BEAM,stopped_before_end,last candle 2023-01-26
+BLZUSDT,BLZ,stopped_before_end,last candle 2024-12-25
+BTCSTUSDT,BTCST,stopped_before_end,last candle 2022-11-28
+BTGUSDT,BTG,stopped_before_end,last candle 2022-10-24
+BTSUSDT,BTS,stopped_before_end,last candle 2023-12-07
+BTTUSDT,BTT,stopped_before_end,last candle 2022-01-17; successor BTTCUSDT
+BURGERUSDT,BURGER,stopped_before_end,last candle 2025-03-28
+BZRXUSDT,BZRX,stopped_before_end,last candle 2021-12-20
+COCOSUSDT,COCOS,stopped_before_end,last candle 2023-05-29; successor COMBOUSDT
+CTXCUSDT,CTXC,stopped_before_end,last candle 2025-04-16
+DNTUSDT,DNT,stopped_before_end,last candle 2022-10-24
+DOCKUSDT,DOCK,stopped_before_end,last candle 2024-07-22
+DREPUSDT,DREP,stopped_before_end,last candle 2024-04-03
+EOSUSDT,EOS,stopped_before_end,last candle 2025-05-26; successor AUSDT
+EPSUSDT,EPS,stopped_before_end,last candle 2022-05-09; successor EPXUSDT
+ERNUSDT,ERN,stopped_before_end,last candle 2025-03-10
+FIROUSDT,FIRO,stopped_before_end,last candle 2025-04-16
+FTMUSDT,FTM,stopped_before_end,last candle 2025-01-13; successor SUSDT
+GTOUSDT,GTO,stopped_before_end,last candle 2022-11-28
+GXSUSDT,GXS,stopped_before_end,last candle 2022-04-25; successor REIUSDT
+HARDUSDT,HARD,stopped_before_end,last candle 2025-04-16
+HNTUSDT,HNT,stopped_before_end,last candle 2022-10-14
+IRISUSDT,IRIS,stopped_before_end,last candle 2024-12-10
+KEEPUSDT,KEEP,stopped_before_end,last candle 2022-02-16; successor TUSDT
+KEYUSDT,KEY,stopped_before_end,last candle 2024-12-10
+KLAYUSDT,KLAY,stopped_before_end,last candle 2024-10-30; successor KAIAUSDT
+KMDUSDT,KMD,stopped_before_end,last candle 2025-07-04
+LINAUSDT,LINA,stopped_before_end,last candle 2025-03-28
+LITUSDT,LIT,stopped_before_end,last candle 2025-02-10
+LTOUSDT,LTO,stopped_before_end,last candle 2025-07-04
+MATICUSDT,MATIC,stopped_before_end,last candle 2024-09-10; successor POLUSDT
+MDXUSDT,MDX,stopped_before_end,last candle 2024-07-22
+MFTUSDT,MFT,stopped_before_end,last candle 2023-01-03; successor HIFIUSDT
+MIRUSDT,MIR,stopped_before_end,last candle 2022-12-27
+MITHUSDT,MITH,stopped_before_end,last candle 2022-12-22
+MKRUSDT,MKR,stopped_before_end,last candle 2025-09-15; successor SKYUSDT
+NANOUSDT,NANO,stopped_before_end,last candle 2022-01-24
+NBSUSDT,NBS,stopped_before_end,last candle 2022-10-24
+NULSUSDT,NULS,stopped_before_end,last candle 2025-04-16
+NUUSDT,NU,stopped_before_end,last candle 2022-02-16; successor TUSDT
+OCEANUSDT,OCEAN,stopped_before_end,last candle 2024-07-01; successor FETUSDT
+OMGUSDT,OMG,stopped_before_end,last candle 2024-06-17
+ORNUSDT,ORN,stopped_before_end,last candle 2024-10-15
+PERLUSDT,PERL,stopped_before_end,last candle 2023-12-07
+PNTUSDT,PNT,stopped_before_end,last candle 2024-04-03
+POLSUSDT,POLS,stopped_before_end,last candle 2024-07-22
+RAMPUSDT,RAMP,stopped_before_end,last candle 2022-07-04
+REEFUSDT,REEF,stopped_before_end,last candle 2024-08-26
+RENUSDT,REN,stopped_before_end,last candle 2024-12-10
+REPUSDT,REP,stopped_before_end,last candle 2022-12-22
+SRMUSDT,SRM,stopped_before_end,last candle 2022-11-28
+STMXUSDT,STMX,stopped_before_end,last candle 2025-02-24
+STPTUSDT,STPT,stopped_before_end,last candle 2025-05-19
+TCTUSDT,TCT,stopped_before_end,last candle 2022-10-24
+TOMOUSDT,TOMO,stopped_before_end,last candle 2023-11-20; successor VICUSDT
+TORNUSDT,TORN,stopped_before_end,last candle 2022-12-27
+TROYUSDT,TROY,stopped_before_end,last candle 2025-04-16
+UNFIUSDT,UNFI,stopped_before_end,last candle 2024-11-06
+VITEUSDT,VITE,stopped_before_end,last candle 2025-02-24
+WAVESUSDT,WAVES,stopped_before_end,last candle 2024-06-17
+WINGUSDT,WING,stopped_before_end,last candle 2025-05-02
+WNXMUSDT,WNXM,stopped_before_end,last candle 2024-06-17
+WRXUSDT,WRX,stopped_before_end,last candle 2024-12-25
+WTCUSDT,WTC,stopped_before_end,last candle 2023-12-07
+XEMUSDT,XEM,stopped_before_end,last candle 2024-06-17
+XMRUSDT,XMR,stopped_before_end,last candle 2024-02-20
+YFIIUSDT,YFII,stopped_before_end,last candle 2023-08-22
