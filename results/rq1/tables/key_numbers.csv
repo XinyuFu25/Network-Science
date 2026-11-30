@@ -1,0 +1,18 @@
+,value
+assets / daily returns,70 / 1584
+mean correlation,0.587
+lambda_1 / N,0.598
+MST tree length (N0 / N1 mean),0.746 (1.373 / 0.786)
+eigenvalues above every simulated value: raw beyond the market mode (N1) / market removed (N0),3 / 8
+"MST hub, degree (N0 / N1 mean largest degree)","DOT, 16 (5.2 / 43.5)"
+MST hub: block-bootstrap resamples with the same hub,38%
+"PMFG hub, degree (N0 / N1 mean largest degree)","VET, 44 (14.6 / 64.6)"
+PMFG clustering (N0 / N1 mean),0.789 (0.582 / 0.808)
+Q raw (N0 / N1 mean),0.443 (0.597 / 0.274)
+Q market removed (N0 mean),0.680 (0.598)
+"NMI / AMI with sectors, raw",0.279 / 0.196
+"NMI / AMI with sectors, market removed",0.381 / 0.280
+within-sector links MST / PMFG / PMFG market removed (expected),51% (34%) / 44% (33%) / 43% (25%)
+"sector assortativity r, MST / PMFG / PMFG market removed",0.249 / 0.169 / 0.237
+"excess of r over relabelling, MST / PMFG (N1 mean)",0.291 / 0.204 (-0.048 / -0.013)
+"Spearman(PMFG eigenvector, mean rho)",0.792

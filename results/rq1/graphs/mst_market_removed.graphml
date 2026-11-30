@@ -1,0 +1,353 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="dist" attr.type="double" />
+  <key id="d0" for="edge" attr.name="rho" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="BTC" />
+    <node id="ETH" />
+    <node id="SOL" />
+    <node id="XRP" />
+    <node id="BNB" />
+    <node id="DOGE" />
+    <node id="ADA" />
+    <node id="AVAX" />
+    <node id="LINK" />
+    <node id="SHIB" />
+    <node id="LTC" />
+    <node id="TRX" />
+    <node id="NEAR" />
+    <node id="DOT" />
+    <node id="RUNE" />
+    <node id="FIL" />
+    <node id="ATOM" />
+    <node id="AAVE" />
+    <node id="ETC" />
+    <node id="UNI" />
+    <node id="BCH" />
+    <node id="FET" />
+    <node id="CRV" />
+    <node id="SAND" />
+    <node id="ICP" />
+    <node id="INJ" />
+    <node id="CHZ" />
+    <node id="HBAR" />
+    <node id="ALGO" />
+    <node id="CAKE" />
+    <node id="XLM" />
+    <node id="VET" />
+    <node id="GRT" />
+    <node id="AR" />
+    <node id="AXS" />
+    <node id="MANA" />
+    <node id="CFX" />
+    <node id="ROSE" />
+    <node id="SNX" />
+    <node id="SUSHI" />
+    <node id="EGLD" />
+    <node id="MASK" />
+    <node id="STX" />
+    <node id="THETA" />
+    <node id="KAVA" />
+    <node id="NEO" />
+    <node id="RSR" />
+    <node id="COMP" />
+    <node id="TRB" />
+    <node id="ZIL" />
+    <node id="ZEC" />
+    <node id="CELO" />
+    <node id="IOTA" />
+    <node id="ONE" />
+    <node id="1INCH" />
+    <node id="LRC" />
+    <node id="ANKR" />
+    <node id="XTZ" />
+    <node id="ENJ" />
+    <node id="CHR" />
+    <node id="TWT" />
+    <node id="DASH" />
+    <node id="IOTX" />
+    <node id="ZEN" />
+    <node id="OM" />
+    <node id="SXP" />
+    <node id="YFI" />
+    <node id="COTI" />
+    <node id="SUPER" />
+    <node id="LPT" />
+    <edge source="BTC" target="ETH">
+      <data key="d0">0.44632917963444013</data>
+      <data key="d1">1.0523030175434829</data>
+    </edge>
+    <edge source="BTC" target="SOL">
+      <data key="d0">0.16814401905937357</data>
+      <data key="d1">1.2898495888595898</data>
+    </edge>
+    <edge source="BTC" target="BNB">
+      <data key="d0">0.20509832080275225</data>
+      <data key="d1">1.2608740454123464</data>
+    </edge>
+    <edge source="BTC" target="DOGE">
+      <data key="d0">0.216762169667401</data>
+      <data key="d1">1.2515892539748006</data>
+    </edge>
+    <edge source="BTC" target="RUNE">
+      <data key="d0">0.11252563152912565</data>
+      <data key="d1">1.3322720206255736</data>
+    </edge>
+    <edge source="BTC" target="STX">
+      <data key="d0">0.14226884218488803</data>
+      <data key="d1">1.3097565864045975</data>
+    </edge>
+    <edge source="ETH" target="AAVE">
+      <data key="d0">0.2575330341803365</data>
+      <data key="d1">1.218578652217134</data>
+    </edge>
+    <edge source="ETH" target="ETC">
+      <data key="d0">0.3545908741914205</data>
+      <data key="d1">1.1361418272456827</data>
+    </edge>
+    <edge source="SOL" target="AVAX">
+      <data key="d0">0.1869141416855234</data>
+      <data key="d1">1.2752143806548581</data>
+    </edge>
+    <edge source="SOL" target="NEAR">
+      <data key="d0">0.1458004386403292</data>
+      <data key="d1">1.3070574290058343</data>
+    </edge>
+    <edge source="SOL" target="AR">
+      <data key="d0">0.14620209854664504</data>
+      <data key="d1">1.3067500919864938</data>
+    </edge>
+    <edge source="XRP" target="ADA">
+      <data key="d0">0.33255686684625624</data>
+      <data key="d1">1.1553727823986022</data>
+    </edge>
+    <edge source="XRP" target="LTC">
+      <data key="d0">0.1742276638788845</data>
+      <data key="d1">1.28512438006686</data>
+    </edge>
+    <edge source="XRP" target="XLM">
+      <data key="d0">0.5950320769932169</data>
+      <data key="d1">0.899964358190682</data>
+    </edge>
+    <edge source="BNB" target="CAKE">
+      <data key="d0">0.4216278757379031</data>
+      <data key="d1">1.075520454721431</data>
+    </edge>
+    <edge source="DOGE" target="SHIB">
+      <data key="d0">0.3468884228898019</data>
+      <data key="d1">1.1429012005507722</data>
+    </edge>
+    <edge source="AVAX" target="EGLD">
+      <data key="d0">0.1308679481640069</data>
+      <data key="d1">1.3184324418308229</data>
+    </edge>
+    <edge source="LINK" target="AAVE">
+      <data key="d0">0.13480330888820455</data>
+      <data key="d1">1.3154441767796878</data>
+    </edge>
+    <edge source="SHIB" target="1INCH">
+      <data key="d0">0.14799527707855228</data>
+      <data key="d1">1.3053771278227972</data>
+    </edge>
+    <edge source="LTC" target="BCH">
+      <data key="d0">0.281143996061749</data>
+      <data key="d1">1.1990462909648243</data>
+    </edge>
+    <edge source="LTC" target="DASH">
+      <data key="d0">0.2514126413290464</data>
+      <data key="d1">1.2235909109428311</data>
+    </edge>
+    <edge source="TRX" target="VET">
+      <data key="d0">0.2797140742926145</data>
+      <data key="d1">1.2002382477719875</data>
+    </edge>
+    <edge source="TRX" target="RSR">
+      <data key="d0">0.23764749248722178</data>
+      <data key="d1">1.2347894618215514</data>
+    </edge>
+    <edge source="NEAR" target="FET">
+      <data key="d0">0.13505923624734498</data>
+      <data key="d1">1.3152496065406407</data>
+    </edge>
+    <edge source="NEAR" target="ROSE">
+      <data key="d0">0.12221834707671386</data>
+      <data key="d1">1.3249767189828552</data>
+    </edge>
+    <edge source="DOT" target="FIL">
+      <data key="d0">0.09399506458477354</data>
+      <data key="d1">1.3461091600722628</data>
+    </edge>
+    <edge source="DOT" target="ATOM">
+      <data key="d0">0.21535187693715163</data>
+      <data key="d1">1.2527155487682335</data>
+    </edge>
+    <edge source="DOT" target="XLM">
+      <data key="d0">0.16123691210020866</data>
+      <data key="d1">1.2951934897147928</data>
+    </edge>
+    <edge source="FIL" target="ICP">
+      <data key="d0">0.23838134816777248</data>
+      <data key="d1">1.2341950022846695</data>
+    </edge>
+    <edge source="ATOM" target="KAVA">
+      <data key="d0">0.09914377757251945</data>
+      <data key="d1">1.3422788253023143</data>
+    </edge>
+    <edge source="ATOM" target="XTZ">
+      <data key="d0">0.1898930045479934</data>
+      <data key="d1">1.2728762669262135</data>
+    </edge>
+    <edge source="AAVE" target="UNI">
+      <data key="d0">0.281466722544354</data>
+      <data key="d1">1.1987771081027916</data>
+    </edge>
+    <edge source="AAVE" target="CRV">
+      <data key="d0">0.1713377228084317</data>
+      <data key="d1">1.2873711797236789</data>
+    </edge>
+    <edge source="AAVE" target="SNX">
+      <data key="d0">0.18145232621556082</data>
+      <data key="d1">1.2794902686495424</data>
+    </edge>
+    <edge source="AAVE" target="COMP">
+      <data key="d0">0.29515386117805015</data>
+      <data key="d1">1.1873046271466727</data>
+    </edge>
+    <edge source="ETC" target="BCH">
+      <data key="d0">0.3012123991420006</data>
+      <data key="d1">1.1821908482626646</data>
+    </edge>
+    <edge source="UNI" target="SUSHI">
+      <data key="d0">0.3491815616888024</data>
+      <data key="d1">1.1408930171678655</data>
+    </edge>
+    <edge source="FET" target="INJ">
+      <data key="d0">0.10464916604600842</data>
+      <data key="d1">1.3381710159422762</data>
+    </edge>
+    <edge source="FET" target="GRT">
+      <data key="d0">0.21704436455629222</data>
+      <data key="d1">1.2513637644136157</data>
+    </edge>
+    <edge source="SAND" target="AXS">
+      <data key="d0">0.3516191623110249</data>
+      <data key="d1">1.1387544403329235</data>
+    </edge>
+    <edge source="SAND" target="MANA">
+      <data key="d0">0.6540169208632535</data>
+      <data key="d1">0.8318450326073319</data>
+    </edge>
+    <edge source="SAND" target="LRC">
+      <data key="d0">0.11233425426028794</data>
+      <data key="d1">1.332415660174941</data>
+    </edge>
+    <edge source="SAND" target="ENJ">
+      <data key="d0">0.454375264498999</data>
+      <data key="d1">1.0446288675898259</data>
+    </edge>
+    <edge source="SAND" target="CHR">
+      <data key="d0">0.1960025296095746</data>
+      <data key="d1">1.268067403879167</data>
+    </edge>
+    <edge source="CHZ" target="MANA">
+      <data key="d0">0.3382674872119589</data>
+      <data key="d1">1.1504194998243389</data>
+    </edge>
+    <edge source="HBAR" target="ALGO">
+      <data key="d0">0.21096195417040114</data>
+      <data key="d1">1.2562149862420835</data>
+    </edge>
+    <edge source="HBAR" target="IOTA">
+      <data key="d0">0.15677681809890312</data>
+      <data key="d1">1.298632497592061</data>
+    </edge>
+    <edge source="ALGO" target="XLM">
+      <data key="d0">0.17326920454816683</data>
+      <data key="d1">1.2858699743378668</data>
+    </edge>
+    <edge source="ALGO" target="ONE">
+      <data key="d0">0.1525994171521041</data>
+      <data key="d1">1.3018452925350967</data>
+    </edge>
+    <edge source="CAKE" target="TWT">
+      <data key="d0">0.13879912863761076</data>
+      <data key="d1">1.3124030412662029</data>
+    </edge>
+    <edge source="VET" target="NEO">
+      <data key="d0">0.3100953088859051</data>
+      <data key="d1">1.174652877333636</data>
+    </edge>
+    <edge source="VET" target="ZIL">
+      <data key="d0">0.24875908695340948</data>
+      <data key="d1">1.2257576538994897</data>
+    </edge>
+    <edge source="VET" target="IOTA">
+      <data key="d0">0.1408553448451158</data>
+      <data key="d1">1.310835348283593</data>
+    </edge>
+    <edge source="MANA" target="THETA">
+      <data key="d0">0.10066021295243167</data>
+      <data key="d1">1.341148602540053</data>
+    </edge>
+    <edge source="CFX" target="STX">
+      <data key="d0">0.07281132393121821</data>
+      <data key="d1">1.3617552467817275</data>
+    </edge>
+    <edge source="CFX" target="OM">
+      <data key="d0">0.12638153000395855</data>
+      <data key="d1">1.3218309044624743</data>
+    </edge>
+    <edge source="MASK" target="ANKR">
+      <data key="d0">0.08953422238702775</data>
+      <data key="d1">1.349418969492405</data>
+    </edge>
+    <edge source="MASK" target="CHR">
+      <data key="d0">0.07242301169143114</data>
+      <data key="d1">1.3620403726091006</data>
+    </edge>
+    <edge source="KAVA" target="SXP">
+      <data key="d0">0.11348110133452094</data>
+      <data key="d1">1.3315546542785834</data>
+    </edge>
+    <edge source="RSR" target="TRB">
+      <data key="d0">0.06226276269101109</data>
+      <data key="d1">1.3694796364378616</data>
+    </edge>
+    <edge source="RSR" target="COTI">
+      <data key="d0">0.07205940616211408</data>
+      <data key="d1">1.362307302951787</data>
+    </edge>
+    <edge source="COMP" target="YFI">
+      <data key="d0">0.1321455001042643</data>
+      <data key="d1">1.3174630923830357</data>
+    </edge>
+    <edge source="ZIL" target="ANKR">
+      <data key="d0">0.1538692284754168</data>
+      <data key="d1">1.300869533446443</data>
+    </edge>
+    <edge source="ZEC" target="DASH">
+      <data key="d0">0.42393333680898637</data>
+      <data key="d1">1.0733747371640658</data>
+    </edge>
+    <edge source="ZEC" target="ZEN">
+      <data key="d0">0.38417676841811743</data>
+      <data key="d1">1.1097956853239992</data>
+    </edge>
+    <edge source="CELO" target="ONE">
+      <data key="d0">0.0937575875755747</data>
+      <data key="d1">1.3462855658621802</data>
+    </edge>
+    <edge source="CHR" target="IOTX">
+      <data key="d0">0.09355847841734638</data>
+      <data key="d1">1.3464334529286277</data>
+    </edge>
+    <edge source="CHR" target="SUPER">
+      <data key="d0">0.1396861822755785</data>
+      <data key="d1">1.3117269668070575</data>
+    </edge>
+    <edge source="ZEN" target="LPT">
+      <data key="d0">0.08790918581284875</data>
+      <data key="d1">1.3506226817191773</data>
+    </edge>
+  </graph>
+</graphml>

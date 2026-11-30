@@ -1,0 +1,11 @@
+coin,sector,MST neighbours,neighbour sectors,cross-sector share,MST betweenness
+DOT,L1,16,3,0.375,0.757
+VET,L1,13,4,0.538,0.575
+ETH,L1,13,5,0.692,0.511
+THETA,Infrastructure,4,3,1.0,0.237
+ENJ,Consumer,5,4,0.6,0.166
+ETC,L1,3,2,0.667,0.138
+ONE,L1,4,1,0.0,0.113
+LTC,Payments,2,2,0.5,0.084
+DASH,Payments,3,1,0.0,0.058
+SAND,Consumer,3,1,0.0,0.058
