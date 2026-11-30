@@ -1,0 +1,71 @@
+base,name,sector,note
+BTC,Bitcoin,Payments,store of value / PoW currency
+ETH,Ethereum,L1,
+SOL,Solana,L1,
+XRP,XRP Ledger,Payments,cross-border payments
+BNB,BNB,L1,BNB Chain gas token; also Binance exchange token
+DOGE,Dogecoin,Meme,
+ADA,Cardano,L1,
+AVAX,Avalanche,L1,
+LINK,Chainlink,Infrastructure,oracle
+SHIB,Shiba Inu,Meme,
+LTC,Litecoin,Payments,
+TRX,TRON,L1,
+NEAR,NEAR Protocol,L1,
+DOT,Polkadot,L1,
+RUNE,THORChain,DeFi,cross-chain DEX on its own chain
+FIL,Filecoin,Infrastructure,storage
+ATOM,Cosmos Hub,L1,
+AAVE,Aave,DeFi,lending
+ETC,Ethereum Classic,L1,PoW smart-contract chain
+UNI,Uniswap,DeFi,DEX
+BCH,Bitcoin Cash,Payments,
+FET,Fetch.ai (ASI),Infrastructure,AI; ASI token merger 2024
+CRV,Curve,DeFi,DEX
+SAND,The Sandbox,Consumer,metaverse / gaming
+ICP,Internet Computer,L1,
+INJ,Injective,L1,finance-focused L1; could be DeFi
+CHZ,Chiliz,Consumer,sports fan tokens; own chain
+HBAR,Hedera,L1,
+ALGO,Algorand,L1,
+CAKE,PancakeSwap,DeFi,DEX
+XLM,Stellar,Payments,
+VET,VeChain,L1,enterprise / supply chain
+GRT,The Graph,Infrastructure,indexing
+AR,Arweave,Infrastructure,storage
+AXS,Axie Infinity,Consumer,gaming
+MANA,Decentraland,Consumer,metaverse
+CFX,Conflux,L1,
+ROSE,Oasis Network,L1,privacy-focused L1
+SNX,Synthetix,DeFi,derivatives
+SUSHI,SushiSwap,DeFi,DEX
+EGLD,MultiversX,L1,
+MASK,Mask Network,Consumer,social
+STX,Stacks,L1,Bitcoin L2 smart-contract layer
+THETA,Theta Network,Infrastructure,video delivery; own chain
+KAVA,Kava,L1,Cosmos chain with DeFi origins
+NEO,Neo,L1,
+RSR,Reserve Rights,DeFi,stablecoin protocol
+COMP,Compound,DeFi,lending
+TRB,Tellor,Infrastructure,oracle
+ZIL,Zilliqa,L1,
+ZEC,Zcash,Payments,privacy coin
+CELO,Celo,L1,mobile payments focus; moved to an Ethereum L2 in 2025
+IOTA,IOTA,Infrastructure,IoT ledger; own chain
+ONE,Harmony,L1,
+1INCH,1inch,DeFi,DEX aggregator
+LRC,Loopring,DeFi,zk-rollup DEX
+ANKR,Ankr,Infrastructure,node / RPC services
+XTZ,Tezos,L1,
+ENJ,Enjin,Consumer,gaming / NFT
+CHR,Chromia,L1,gaming-focused L1
+TWT,Trust Wallet Token,Infrastructure,wallet; Binance-affiliated
+DASH,Dash,Payments,
+IOTX,IoTeX,Infrastructure,IoT / DePIN; own chain
+ZEN,Horizen,Payments,privacy coin
+OM,MANTRA,DeFi,staking/lending; pivoted to an RWA L1 in 2024
+SXP,Solar (Swipe),Payments,crypto card payments; rebranded Solar
+YFI,yearn.finance,DeFi,yield aggregator
+COTI,COTI,Payments,fintech payments network
+SUPER,SuperVerse,Consumer,NFT / gaming
+LPT,Livepeer,Infrastructure,video transcoding / DePIN
