@@ -1,0 +1,702 @@
+symbol,fetch_status,first_date,last_date,n_rows,detail,fetched_utc
+0GUSDT,not_trading_at_start,,,0,first candle 2025-09-22,2026-11-19 17:51
+1000CHEEMSUSDT,not_trading_at_start,,,0,first candle 2025-02-09,2026-11-19 17:51
+1MBABYDOGEUSDT,not_trading_at_start,,,0,first candle 2024-09-16,2026-11-19 17:51
+1000CATUSDT,not_trading_at_start,,,0,first candle 2024-12-17,2026-11-19 17:51
+1000SATSUSDT,not_trading_at_start,,,0,first candle 2023-12-12,2026-11-19 17:51
+2ZUSDT,not_trading_at_start,,,0,first candle 2025-10-02,2026-11-19 17:51
+AAOIBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AAPLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+A2ZUSDT,not_trading_at_start,,,0,first candle 2025-07-30,2026-11-19 17:51
+1INCHUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ACAUSDT,not_trading_at_start,,,0,first candle 2022-01-25,2026-11-19 17:51
+ACEUSDT,not_trading_at_start,,,0,first candle 2023-12-18,2026-11-19 17:51
+ACHUSDT,not_trading_at_start,,,0,first candle 2022-01-10,2026-11-19 17:51
+AAVEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ACTUSDT,not_trading_at_start,,,0,first candle 2024-11-11,2026-11-19 17:51
+ADBEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ACXUSDT,not_trading_at_start,,,0,first candle 2024-12-06,2026-11-19 17:51
+ACMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ADXUSDT,not_trading_at_start,,,0,first candle 2021-10-29,2026-11-19 17:51
+AERGOUSDT,not_trading_at_start,,,0,first candle 2023-05-05,2026-11-19 17:51
+AEROUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AEVOUSDT,not_trading_at_start,,,0,first candle 2024-03-13,2026-11-19 17:51
+ADAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AGPUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AIGENSYNUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AGLDUSDT,not_trading_at_start,,,0,first candle 2021-10-05,2026-11-19 17:51
+AGIXUSDT,not_trading_at_start,,,0,first candle 2023-02-17,2026-11-19 17:51
+AIONUSDT,ok,2021-06-30,2023-02-27,608,,2026-11-19 17:51
+AIUSDT,not_trading_at_start,,,0,first candle 2024-01-04,2026-11-19 17:51
+AIXBTUSDT,not_trading_at_start,,,0,first candle 2025-01-10,2026-11-19 17:51
+ALABBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ALCXUSDT,not_trading_at_start,,,0,first candle 2021-11-30,2026-11-19 17:51
+ALLOUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ALPACAUSDT,not_trading_at_start,,,0,first candle 2021-08-11,2026-11-19 17:51
+AKROUSDT,ok,2021-06-30,2024-12-25,1275,,2026-11-19 17:51
+ALGOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ALICEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ALPINEUSDT,not_trading_at_start,,,0,first candle 2022-02-21,2026-11-19 17:51
+AMCBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AMDBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AMBUSDT,not_trading_at_start,,,0,first candle 2023-03-03,2026-11-19 17:51
+ALPHAUSDT,ok,2021-06-30,2025-07-04,1466,,2026-11-19 17:51
+AMATBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ALTUSDT,not_trading_at_start,,,0,first candle 2024-01-25,2026-11-19 17:51
+AMZNBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AMPUSDT,not_trading_at_start,,,0,first candle 2021-11-23,2026-11-19 17:51
+ANCUSDT,not_trading_at_start,,,0,first candle 2022-01-25,2026-11-19 17:51
+ANIMEUSDT,not_trading_at_start,,,0,first candle 2025-01-23,2026-11-19 17:51
+ANTUSDT,ok,2021-06-30,2024-02-20,966,,2026-11-19 17:51
+ANYUSDT,not_trading_at_start,,,0,first candle 2021-12-04,2026-11-19 17:51
+APEUSDT,not_trading_at_start,,,0,first candle 2022-03-17,2026-11-19 17:51
+API3USDT,not_trading_at_start,,,0,first candle 2022-01-21,2026-11-19 17:51
+APPBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ANKRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+APTUSDT,not_trading_at_start,,,0,first candle 2022-10-19,2026-11-19 17:51
+ARBUSDT,not_trading_at_start,,,0,first candle 2023-03-23,2026-11-19 17:51
+ARKUSDT,not_trading_at_start,,,0,first candle 2023-09-22,2026-11-19 17:51
+ARMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ARDRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ASMLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ARKMUSDT,not_trading_at_start,,,0,first candle 2023-07-18,2026-11-19 17:51
+ASTERUSDT,not_trading_at_start,,,0,first candle 2025-10-06,2026-11-19 17:51
+ARPAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ASTRUSDT,not_trading_at_start,,,0,first candle 2022-02-28,2026-11-19 17:51
+ASRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ASTSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ARUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ASTUSDT,not_trading_at_start,,,0,first candle 2023-05-19,2026-11-19 17:51
+ATUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AUCTIONUSDT,not_trading_at_start,,,0,first candle 2021-10-29,2026-11-19 17:51
+ATAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ATMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AUSDT,not_trading_at_start,,,0,first candle 2025-05-28,2026-11-19 17:51
+ATOMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AUTOUSDT,ok,2021-06-30,2023-04-18,658,,2026-11-19 17:51
+AUDIOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AVGOBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AVNTUSDT,not_trading_at_start,,,0,first candle 2025-09-15,2026-11-19 17:51
+AVAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AVAXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+AXLUSDT,not_trading_at_start,,,0,first candle 2024-03-01,2026-11-19 17:51
+AWEUSDT,not_trading_at_start,,,0,first candle 2025-05-21,2026-11-19 17:51
+BABABUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+AXTIBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BABYUSDT,not_trading_at_start,,,0,first candle 2025-04-10,2026-11-19 17:51
+BANANAS31USDT,not_trading_at_start,,,0,first candle 2025-03-27,2026-11-19 17:51
+AXSUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BANANAUSDT,not_trading_at_start,,,0,first candle 2024-07-20,2026-11-19 17:51
+BADGERUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+BALUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+BARDUSDT,not_trading_at_start,,,0,first candle 2025-09-18,2026-11-19 17:51
+BAKEUSDT,ok,2021-06-30,2025-09-17,1541,,2026-11-19 17:51
+BANKUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BBBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BANDUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BBUSDT,not_trading_at_start,,,0,first candle 2024-05-13,2026-11-19 17:51
+BCCUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BCHABCUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BATUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BCHSVUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BEAMUSDT,ok,2021-06-30,2023-01-26,576,,2026-11-19 17:51
+BARUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BEAMXUSDT,not_trading_at_start,,,0,first candle 2023-11-14,2026-11-19 17:51
+BERAUSDT,not_trading_at_start,,,0,first candle 2025-02-06,2026-11-19 17:51
+BEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BCHUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BETAUSDT,not_trading_at_start,,,0,first candle 2021-10-08,2026-11-19 17:51
+BIGTIMEUSDT,not_trading_at_start,,,0,first candle 2025-04-11,2026-11-19 17:51
+BICOUSDT,not_trading_at_start,,,0,first candle 2021-12-09,2026-11-19 17:51
+BELUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BKRWUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BIFIUSDT,not_trading_at_start,,,0,first candle 2022-04-01,2026-11-19 17:51
+BMNRBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BIOUSDT,not_trading_at_start,,,0,first candle 2025-01-03,2026-11-19 17:51
+BLURUSDT,not_trading_at_start,,,0,first candle 2023-11-24,2026-11-19 17:51
+BMTUSDT,not_trading_at_start,,,0,first candle 2025-03-18,2026-11-19 17:51
+BNCBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BNXUSDT,not_trading_at_start,,,0,first candle 2021-11-04,2026-11-19 17:51
+BOMEUSDT,not_trading_at_start,,,0,first candle 2024-03-16,2026-11-19 17:51
+BNBUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BOTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BLZUSDT,ok,2021-06-30,2024-12-25,1275,,2026-11-19 17:51
+BONKUSDT,not_trading_at_start,,,0,first candle 2023-12-15,2026-11-19 17:51
+BREVUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BRKBBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BROCCOLI714USDT,not_trading_at_start,,,0,first candle 2025-03-27,2026-11-19 17:51
+BSPBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+BONDUSDT,not_trading_at_start,,,0,first candle 2021-07-05,2026-11-19 17:51
+BNTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+BTCSTUSDT,ok,2021-06-30,2022-11-28,517,,2026-11-19 17:51
+BTGUSDT,ok,2021-06-30,2022-10-24,482,,2026-11-19 17:51
+BSWUSDT,not_trading_at_start,,,0,first candle 2022-03-21,2026-11-19 17:51
+BTSUSDT,ok,2021-06-30,2023-12-07,891,,2026-11-19 17:51
+BTTCUSDT,not_trading_at_start,,,0,first candle 2022-01-25,2026-11-19 17:51
+BTTUSDT,ok,2021-06-30,2022-01-17,202,,2026-11-19 17:51
+BZRXUSDT,ok,2021-06-30,2021-12-20,174,,2026-11-19 17:51
+BTCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CATIUSDT,not_trading_at_start,,,0,first candle 2024-09-20,2026-11-19 17:51
+C98USDT,not_trading_at_start,,,0,first candle 2021-07-23,2026-11-19 17:51
+CBRSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CETUSUSDT,not_trading_at_start,,,0,first candle 2024-11-06,2026-11-19 17:51
+BURGERUSDT,ok,2021-06-30,2025-03-28,1368,,2026-11-19 17:51
+CFGUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CAKEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CELOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CGPTUSDT,not_trading_at_start,,,0,first candle 2025-01-10,2026-11-19 17:51
+CHESSUSDT,not_trading_at_start,,,0,first candle 2021-10-22,2026-11-19 17:51
+CELRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CHIPUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CITYUSDT,not_trading_at_start,,,0,first candle 2021-11-10,2026-11-19 17:51
+CFXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CLVUSDT,not_trading_at_start,,,0,first candle 2021-07-29,2026-11-19 17:51
+COHRBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+COINBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CHRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CHZUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+COCOSUSDT,ok,2021-06-30,2023-05-29,699,,2026-11-19 17:51
+CKBUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+COOKIEUSDT,not_trading_at_start,,,0,first candle 2025-01-10,2026-11-19 17:51
+COWUSDT,not_trading_at_start,,,0,first candle 2024-11-06,2026-11-19 17:51
+COMBOUSDT,not_trading_at_start,,,0,first candle 2023-06-02,2026-11-19 17:51
+CRCLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CRDOBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+COMPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CREAMUSDT,not_trading_at_start,,,0,first candle 2023-09-22,2026-11-19 17:51
+COSUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+COTIUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CRWVBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CRWDBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CRMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CUSDT,not_trading_at_start,,,0,first candle 2025-07-18,2026-11-19 17:51
+CTKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CTSIUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CVPUSDT,not_trading_at_start,,,0,first candle 2021-10-04,2026-11-19 17:51
+CRVUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CTXCUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+CVXUSDT,not_trading_at_start,,,0,first candle 2021-12-23,2026-11-19 17:51
+CYPHBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+CVCUSDT,ok,2021-06-30,2025-10-31,1432,,2026-11-19 17:51
+DARUSDT,not_trading_at_start,,,0,first candle 2021-11-04,2026-11-19 17:51
+DELLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+DASHUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DATAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+CYBERUSDT,not_trading_at_start,,,0,first candle 2023-08-15,2026-11-19 17:51
+DCRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DFUSDT,not_trading_at_start,,,0,first candle 2021-09-24,2026-11-19 17:51
+DEGOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DJTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+DEXEUSDT,not_trading_at_start,,,0,first candle 2021-07-23,2026-11-19 17:51
+DENTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DNTUSDT,ok,2021-06-30,2022-10-24,482,,2026-11-19 17:51
+DGBUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DIAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DOGSUSDT,not_trading_at_start,,,0,first candle 2024-08-26,2026-11-19 17:51
+DOLOUSDT,not_trading_at_start,,,0,first candle 2025-08-27,2026-11-19 17:51
+DOCKUSDT,ok,2021-06-30,2024-07-22,1119,,2026-11-19 17:51
+DRAMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+DOGEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DODOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DOTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+DYDXUSDT,not_trading_at_start,,,0,first candle 2021-09-09,2026-11-19 17:51
+DUSDT,not_trading_at_start,,,0,first candle 2025-01-09,2026-11-19 17:51
+DREPUSDT,ok,2021-06-30,2024-04-03,1009,,2026-11-19 17:51
+EDENUSDT,not_trading_at_start,,,0,first candle 2025-09-30,2026-11-19 17:51
+DUSKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+EDUUSDT,not_trading_at_start,,,0,first candle 2023-04-28,2026-11-19 17:51
+EIGENUSDT,not_trading_at_start,,,0,first candle 2024-10-01,2026-11-19 17:51
+DYMUSDT,not_trading_at_start,,,0,first candle 2024-02-06,2026-11-19 17:51
+ELFUSDT,not_trading_at_start,,,0,first candle 2021-09-08,2026-11-19 17:51
+ENAUSDT,not_trading_at_start,,,0,first candle 2024-04-02,2026-11-19 17:51
+ENSOUSDT,not_trading_at_start,,,0,first candle 2025-10-14,2026-11-19 17:51
+ENSUSDT,not_trading_at_start,,,0,first candle 2021-11-10,2026-11-19 17:51
+EPICUSDT,not_trading_at_start,,,0,first candle 2025-03-13,2026-11-19 17:51
+ENJUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+EPSUSDT,ok,2021-06-30,2022-05-09,314,,2026-11-19 17:51
+EPXUSDT,not_trading_at_start,,,0,first candle 2022-05-23,2026-11-19 17:51
+EOSUSDT,ok,2021-06-30,2025-05-26,1427,,2026-11-19 17:51
+EGLDUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ERDUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ERAUSDT,not_trading_at_start,,,0,first candle 2025-07-17,2026-11-19 17:51
+ESPUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+EULUSDT,not_trading_at_start,,,0,first candle 2025-10-13,2026-11-19 17:51
+ETHFIUSDT,not_trading_at_start,,,0,first candle 2024-03-18,2026-11-19 17:51
+EWJBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ERNUSDT,ok,2021-06-30,2025-03-10,1350,,2026-11-19 17:51
+EWTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ETHUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+EWYBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+EWZBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+EWZSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ETCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FFUSDT,not_trading_at_start,,,0,first candle 2025-09-29,2026-11-19 17:51
+FARMUSDT,not_trading_at_start,,,0,first candle 2021-08-11,2026-11-19 17:51
+FIDAUSDT,not_trading_at_start,,,0,first candle 2021-09-30,2026-11-19 17:51
+FETUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FISUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FIROUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+FIOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FOGOUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+FLNCBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+FLMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FLOWUSDT,not_trading_at_start,,,0,first candle 2021-07-30,2026-11-19 17:51
+FLUXUSDT,not_trading_at_start,,,0,first candle 2021-12-10,2026-11-19 17:51
+FLOKIUSDT,not_trading_at_start,,,0,first candle 2023-05-05,2026-11-19 17:51
+FILUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FORMUSDT,not_trading_at_start,,,0,first candle 2025-03-19,2026-11-19 17:51
+FORUSDT,not_trading_at_start,,,0,first candle 2021-08-20,2026-11-19 17:51
+FRONTUSDT,not_trading_at_start,,,0,first candle 2021-10-04,2026-11-19 17:51
+FORTHUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+FTMUSDT,ok,2021-06-30,2025-01-13,1294,,2026-11-19 17:51
+FUSDT,not_trading_at_start,,,0,first candle 2025-10-25,2026-11-19 17:51
+FWDIBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+FXSUSDT,not_trading_at_start,,,0,first candle 2021-12-10,2026-11-19 17:51
+FUNUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+GALAUSDT,not_trading_at_start,,,0,first candle 2021-09-13,2026-11-19 17:51
+GASUSDT,not_trading_at_start,,,0,first candle 2023-03-17,2026-11-19 17:51
+GALUSDT,not_trading_at_start,,,0,first candle 2022-05-05,2026-11-19 17:51
+GENIUSUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GEVBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GIGGLEUSDT,not_trading_at_start,,,0,first candle 2025-10-25,2026-11-19 17:51
+GFTUSDT,not_trading_at_start,,,0,first candle 2023-09-22,2026-11-19 17:51
+FTTUSDT,ok,2021-06-30,2025-10-31,1275,,2026-11-19 17:51
+GLMRUSDT,not_trading_at_start,,,0,first candle 2022-01-11,2026-11-19 17:51
+GLWBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GMEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GMTUSDT,not_trading_at_start,,,0,first candle 2022-03-09,2026-11-19 17:51
+GHSTUSDT,not_trading_at_start,,,0,first candle 2021-08-20,2026-11-19 17:51
+GMXUSDT,not_trading_at_start,,,0,first candle 2022-10-05,2026-11-19 17:51
+GLMUSDT,not_trading_at_start,,,0,first candle 2023-03-17,2026-11-19 17:51
+GNOUSDT,not_trading_at_start,,,0,first candle 2021-08-30,2026-11-19 17:51
+GNSUSDT,not_trading_at_start,,,0,first candle 2023-02-17,2026-11-19 17:51
+GOOGLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GPROBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GRAMUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GPSUSDT,not_trading_at_start,,,0,first candle 2025-03-04,2026-11-19 17:51
+GSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+GTOUSDT,ok,2021-06-30,2022-11-28,517,,2026-11-19 17:51
+GXSUSDT,ok,2021-06-30,2022-04-25,300,,2026-11-19 17:51
+GUSDT,not_trading_at_start,,,0,first candle 2024-07-19,2026-11-19 17:51
+GUNUSDT,not_trading_at_start,,,0,first candle 2025-03-31,2026-11-19 17:51
+GRTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+HAEDALUSDT,not_trading_at_start,,,0,first candle 2025-05-21,2026-11-19 17:51
+HCUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+HEIUSDT,not_trading_at_start,,,0,first candle 2025-02-13,2026-11-19 17:51
+HEMIUSDT,not_trading_at_start,,,0,first candle 2025-09-23,2026-11-19 17:51
+GTCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+HARDUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+HFTUSDT,not_trading_at_start,,,0,first candle 2022-11-07,2026-11-19 17:51
+HBARUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+HMSTRUSDT,not_trading_at_start,,,0,first candle 2024-09-26,2026-11-19 17:51
+HIMSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+HNTUSDT,ok,2021-06-30,2022-10-14,472,,2026-11-19 17:51
+HIGHUSDT,not_trading_at_start,,,0,first candle 2021-12-17,2026-11-19 17:51
+HIFIUSDT,not_trading_at_start,,,0,first candle 2023-01-12,2026-11-19 17:51
+HOLOUSDT,not_trading_at_start,,,0,first candle 2025-09-11,2026-11-19 17:51
+HOMEUSDT,not_trading_at_start,,,0,first candle 2025-06-12,2026-11-19 17:51
+HOODBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+HIVEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+HPEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+HOOKUSDT,not_trading_at_start,,,0,first candle 2022-12-01,2026-11-19 17:51
+HUMAUSDT,not_trading_at_start,,,0,first candle 2025-05-26,2026-11-19 17:51
+HYPERUSDT,not_trading_at_start,,,0,first candle 2025-04-22,2026-11-19 17:51
+HYPEUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+IBMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+HOTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+IDEXUSDT,not_trading_at_start,,,0,first candle 2021-09-09,2026-11-19 17:51
+IDUSDT,not_trading_at_start,,,0,first candle 2023-03-22,2026-11-19 17:51
+ILVUSDT,not_trading_at_start,,,0,first candle 2021-09-22,2026-11-19 17:51
+ICPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+INITUSDT,not_trading_at_start,,,0,first candle 2025-04-24,2026-11-19 17:51
+INTCBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+INTWBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ICXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+INJUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+IMXUSDT,not_trading_at_start,,,0,first candle 2022-01-10,2026-11-19 17:51
+IOUSDT,not_trading_at_start,,,0,first candle 2024-06-11,2026-11-19 17:51
+IOSTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+IRENBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+IQUSDT,not_trading_at_start,,,0,first candle 2023-09-22,2026-11-19 17:51
+IOTAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+IOTXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+IWMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+JPMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+IRISUSDT,ok,2021-06-30,2024-12-10,1260,,2026-11-19 17:51
+JASMYUSDT,not_trading_at_start,,,0,first candle 2021-11-22,2026-11-19 17:51
+JUPUSDT,not_trading_at_start,,,0,first candle 2024-01-31,2026-11-19 17:51
+JTOUSDT,not_trading_at_start,,,0,first candle 2023-12-07,2026-11-19 17:51
+JSTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+JOEUSDT,not_trading_at_start,,,0,first candle 2021-12-28,2026-11-19 17:51
+KAITOUSDT,not_trading_at_start,,,0,first candle 2025-02-20,2026-11-19 17:51
+KAIAUSDT,not_trading_at_start,,,0,first candle 2024-10-31,2026-11-19 17:51
+KATUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+KEEPUSDT,ok,2021-06-30,2022-02-16,232,,2026-11-19 17:51
+KERNELUSDT,not_trading_at_start,,,0,first candle 2025-04-14,2026-11-19 17:51
+KDAUSDT,not_trading_at_start,,,0,first candle 2022-03-11,2026-11-19 17:51
+JUVUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+KAVAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+KITEUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+KGSTUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+KEYUSDT,ok,2021-06-30,2024-12-10,1233,,2026-11-19 17:51
+KMNOUSDT,not_trading_at_start,,,0,first candle 2025-05-06,2026-11-19 17:51
+KORUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+KLAYUSDT,ok,2021-06-30,2024-10-30,1219,,2026-11-19 17:51
+KP3RUSDT,not_trading_at_start,,,0,first candle 2021-11-12,2026-11-19 17:51
+KSTRBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+KMDUSDT,ok,2021-06-30,2025-07-04,1466,,2026-11-19 17:51
+LAUSDT,not_trading_at_start,,,0,first candle 2025-07-09,2026-11-19 17:51
+KSMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+KNCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LENDUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+LAZIOUSDT,not_trading_at_start,,,0,first candle 2021-10-21,2026-11-19 17:51
+LAYERUSDT,not_trading_at_start,,,0,first candle 2025-02-11,2026-11-19 17:51
+LDOUSDT,not_trading_at_start,,,0,first candle 2022-05-09,2026-11-19 17:51
+LINEAUSDT,not_trading_at_start,,,0,first candle 2025-09-10,2026-11-19 17:51
+LEVERUSDT,not_trading_at_start,,,0,first candle 2022-07-13,2026-11-19 17:51
+LISTAUSDT,not_trading_at_start,,,0,first candle 2024-06-20,2026-11-19 17:51
+LITEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+LLYBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+LINAUSDT,ok,2021-06-30,2025-03-28,1368,,2026-11-19 17:51
+LINKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LOOMUSDT,not_trading_at_start,,,0,first candle 2023-03-24,2026-11-19 17:51
+LQTYUSDT,not_trading_at_start,,,0,first candle 2023-02-28,2026-11-19 17:51
+LOKAUSDT,not_trading_at_start,,,0,first candle 2022-01-20,2026-11-19 17:51
+LITUSDT,ok,2021-06-30,2025-02-10,1322,,2026-11-19 17:51
+LRCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LPTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LUNCUSDT,not_trading_at_start,,,0,first candle 2022-09-09,2026-11-19 17:51
+LTCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LUMIAUSDT,not_trading_at_start,,,0,first candle 2024-10-18,2026-11-19 17:51
+LSKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+LTOUSDT,ok,2021-06-30,2025-07-04,1466,,2026-11-19 17:51
+MANTRAUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MANTAUSDT,not_trading_at_start,,,0,first candle 2024-01-18,2026-11-19 17:51
+MAGICUSDT,not_trading_at_start,,,0,first candle 2022-12-12,2026-11-19 17:51
+MARSCOINUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MANAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+MBOXUSDT,not_trading_at_start,,,0,first candle 2021-08-19,2026-11-19 17:51
+MAVUSDT,not_trading_at_start,,,0,first candle 2023-06-28,2026-11-19 17:51
+MCOUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MASKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+MCUSDT,not_trading_at_start,,,0,first candle 2021-12-02,2026-11-19 17:51
+MATICUSDT,ok,2021-06-30,2024-09-10,1169,,2026-11-19 17:51
+MBLUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+MDBBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MEMEUSDT,not_trading_at_start,,,0,first candle 2023-11-03,2026-11-19 17:51
+MEGAUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+METABUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MELIBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+METUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+METISUSDT,not_trading_at_start,,,0,first candle 2024-03-11,2026-11-19 17:51
+MDXUSDT,ok,2021-06-30,2024-07-22,1119,,2026-11-19 17:51
+MFTUSDT,ok,2021-06-30,2023-01-03,553,,2026-11-19 17:51
+MDTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+MIRAUSDT,not_trading_at_start,,,0,first candle 2025-09-26,2026-11-19 17:51
+MEUSDT,not_trading_at_start,,,0,first candle 2024-12-10,2026-11-19 17:51
+MIRUSDT,ok,2021-06-30,2022-12-27,546,,2026-11-19 17:51
+MINAUSDT,not_trading_at_start,,,0,first candle 2021-08-10,2026-11-19 17:51
+MITHUSDT,ok,2021-06-30,2022-12-22,541,,2026-11-19 17:51
+MMTUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MITOUSDT,not_trading_at_start,,,0,first candle 2025-08-29,2026-11-19 17:51
+MLNUSDT,not_trading_at_start,,,0,first candle 2021-07-05,2026-11-19 17:51
+MOBUSDT,not_trading_at_start,,,0,first candle 2022-04-29,2026-11-19 17:51
+MORPHOUSDT,not_trading_at_start,,,0,first candle 2025-10-03,2026-11-19 17:51
+MOVEUSDT,not_trading_at_start,,,0,first candle 2024-12-09,2026-11-19 17:51
+MRNABUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MOVRUSDT,not_trading_at_start,,,0,first candle 2021-11-08,2026-11-19 17:51
+MRVLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MSFTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MSTRBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MUBARAKUSDT,not_trading_at_start,,,0,first candle 2025-03-27,2026-11-19 17:51
+MKRUSDT,ok,2021-06-30,2025-09-15,1539,,2026-11-19 17:51
+MULTIUSDT,not_trading_at_start,,,0,first candle 2022-04-06,2026-11-19 17:51
+MUUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+MVLLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NBISBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NANOUSDT,ok,2021-06-30,2022-01-24,209,,2026-11-19 17:51
+MTLUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NBSUSDT,ok,2021-06-30,2022-10-24,482,,2026-11-19 17:51
+NEIROUSDT,not_trading_at_start,,,0,first candle 2024-09-16,2026-11-19 17:51
+NEBLUSDT,not_trading_at_start,,,0,first candle 2022-10-14,2026-11-19 17:51
+NEWTUSDT,not_trading_at_start,,,0,first candle 2025-06-24,2026-11-19 17:51
+NEXOUSDT,not_trading_at_start,,,0,first candle 2022-04-29,2026-11-19 17:51
+NFLXBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NEARUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NFPUSDT,not_trading_at_start,,,0,first candle 2023-12-27,2026-11-19 17:51
+NIGHTUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NEOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NOKBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NILUSDT,not_trading_at_start,,,0,first candle 2025-03-24,2026-11-19 17:51
+NOMUSDT,not_trading_at_start,,,0,first candle 2025-10-01,2026-11-19 17:51
+NPXSUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NKNUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NOTUSDT,not_trading_at_start,,,0,first candle 2024-05-16,2026-11-19 17:51
+NUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+NMRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NTRNUSDT,not_trading_at_start,,,0,first candle 2023-10-10,2026-11-19 17:51
+NXPCUSDT,not_trading_at_start,,,0,first candle 2025-05-15,2026-11-19 17:51
+NUUSDT,ok,2021-06-30,2022-02-16,232,,2026-11-19 17:51
+NVDABUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+OAXUSDT,not_trading_at_start,,,0,first candle 2023-03-24,2026-11-19 17:51
+OCEANUSDT,ok,2021-06-30,2024-07-01,1098,,2026-11-19 17:51
+OMNIUSDT,not_trading_at_start,,,0,first candle 2024-04-17,2026-11-19 17:51
+OGUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+OMGUSDT,ok,2021-06-30,2024-06-17,1084,,2026-11-19 17:51
+ONDOUSDT,not_trading_at_start,,,0,first candle 2025-04-11,2026-11-19 17:51
+OGNUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+OOKIUSDT,not_trading_at_start,,,0,first candle 2021-12-24,2026-11-19 17:51
+OMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+OPENUSDT,not_trading_at_start,,,0,first candle 2025-09-08,2026-11-19 17:51
+ONGUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+NULSUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+ONTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+OPUSDT,not_trading_at_start,,,0,first candle 2022-06-01,2026-11-19 17:51
+ORCLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ONEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+OPNUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ORDIUSDT,not_trading_at_start,,,0,first candle 2023-11-07,2026-11-19 17:51
+OPGUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+ORCAUSDT,not_trading_at_start,,,0,first candle 2024-12-06,2026-11-19 17:51
+ORNUSDT,ok,2021-06-30,2024-10-15,1204,,2026-11-19 17:51
+OSMOUSDT,not_trading_at_start,,,0,first candle 2022-10-28,2026-11-19 17:51
+PARTIUSDT,not_trading_at_start,,,0,first candle 2025-03-25,2026-11-19 17:51
+PDAUSDT,not_trading_at_start,,,0,first candle 2024-03-01,2026-11-19 17:51
+PDDBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+PENGBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+PENGUUSDT,not_trading_at_start,,,0,first candle 2024-12-17,2026-11-19 17:51
+PENDLEUSDT,not_trading_at_start,,,0,first candle 2023-07-03,2026-11-19 17:51
+PEPEUSDT,not_trading_at_start,,,0,first candle 2023-05-05,2026-11-19 17:51
+OXTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+PERLUSDT,ok,2021-06-30,2023-12-07,891,,2026-11-19 17:51
+PEOPLEUSDT,not_trading_at_start,,,0,first candle 2021-12-23,2026-11-19 17:51
+PIVXUSDT,not_trading_at_start,,,0,first candle 2023-11-16,2026-11-19 17:51
+PIXELUSDT,not_trading_at_start,,,0,first candle 2024-02-19,2026-11-19 17:51
+PERPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+PHAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+PLAUSDT,not_trading_at_start,,,0,first candle 2021-11-23,2026-11-19 17:51
+PLTRBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+PNUTUSDT,not_trading_at_start,,,0,first candle 2024-11-11,2026-11-19 17:51
+PLUMEUSDT,not_trading_at_start,,,0,first candle 2025-08-18,2026-11-19 17:51
+POLYUSDT,not_trading_at_start,,,0,first candle 2021-09-09,2026-11-19 17:51
+POLUSDT,not_trading_at_start,,,0,first candle 2024-09-13,2026-11-19 17:51
+PNTUSDT,ok,2021-06-30,2024-04-03,1009,,2026-11-19 17:51
+POLYXUSDT,not_trading_at_start,,,0,first candle 2022-10-17,2026-11-19 17:51
+POLSUSDT,ok,2021-06-30,2024-07-22,1119,,2026-11-19 17:51
+POWRUSDT,not_trading_at_start,,,0,first candle 2021-11-17,2026-11-19 17:51
+PORTOUSDT,not_trading_at_start,,,0,first candle 2021-11-16,2026-11-19 17:51
+PHBUSDT,not_trading_at_start,,,0,first candle 2022-11-18,2026-11-19 17:51
+PORTALUSDT,not_trading_at_start,,,0,first candle 2024-02-29,2026-11-19 17:51
+PROMUSDT,not_trading_at_start,,,0,first candle 2023-03-17,2026-11-19 17:51
+PROVEUSDT,not_trading_at_start,,,0,first candle 2025-08-05,2026-11-19 17:51
+PROSUSDT,not_trading_at_start,,,0,first candle 2023-01-27,2026-11-19 17:51
+PONDUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+PUMPUSDT,not_trading_at_start,,,0,first candle 2025-09-11,2026-11-19 17:51
+PYPLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+QCOMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+PYTHUSDT,not_trading_at_start,,,0,first candle 2024-02-02,2026-11-19 17:51
+QIUSDT,not_trading_at_start,,,0,first candle 2021-11-15,2026-11-19 17:51
+PSGUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+PUNDIXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+QNTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+QQQBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+QNTUSDT,not_trading_at_start,,,0,first candle 2021-07-29,2026-11-19 17:51
+PYRUSDT,not_trading_at_start,,,0,first candle 2021-11-26,2026-11-19 17:51
+QUICKUSDT,not_trading_at_start,,,0,first candle 2021-08-13,2026-11-19 17:51
+QKCUSDT,not_trading_at_start,,,0,first candle 2023-03-17,2026-11-19 17:51
+RAMPUSDT,ok,2021-06-30,2022-07-04,370,,2026-11-19 17:51
+RADUSDT,not_trading_at_start,,,0,first candle 2021-10-07,2026-11-19 17:51
+RAREUSDT,not_trading_at_start,,,0,first candle 2021-10-11,2026-11-19 17:51
+QTUMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+RDDTBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+RAYUSDT,not_trading_at_start,,,0,first candle 2021-08-10,2026-11-19 17:51
+REDUSDT,not_trading_at_start,,,0,first candle 2025-02-28,2026-11-19 17:51
+RDNTUSDT,not_trading_at_start,,,0,first candle 2023-03-30,2026-11-19 17:51
+RENDERUSDT,not_trading_at_start,,,0,first candle 2024-07-26,2026-11-19 17:51
+REIUSDT,not_trading_at_start,,,0,first candle 2022-05-04,2026-11-19 17:51
+REPUSDT,ok,2021-06-30,2022-12-22,541,,2026-11-19 17:51
+REEFUSDT,ok,2021-06-30,2024-08-26,1154,,2026-11-19 17:51
+REUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+RESOLVUSDT,not_trading_at_start,,,0,first candle 2025-06-11,2026-11-19 17:51
+REQUSDT,not_trading_at_start,,,0,first candle 2021-08-20,2026-11-19 17:51
+RKLBBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+RGTUSDT,not_trading_at_start,,,0,first candle 2021-11-05,2026-11-19 17:51
+REZUSDT,not_trading_at_start,,,0,first candle 2024-04-30,2026-11-19 17:51
+RENUSDT,ok,2021-06-30,2024-12-10,1260,,2026-11-19 17:51
+ROBOUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+RNDRUSDT,not_trading_at_start,,,0,first candle 2021-11-27,2026-11-19 17:51
+RONINUSDT,not_trading_at_start,,,0,first candle 2024-02-05,2026-11-19 17:51
+RIFUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+RPLUSDT,not_trading_at_start,,,0,first candle 2023-01-18,2026-11-19 17:51
+RLCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+ROSEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+RWUSDUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SAHARAUSDT,not_trading_at_start,,,0,first candle 2025-06-26,2026-11-19 17:51
+SAGAUSDT,not_trading_at_start,,,0,first candle 2024-04-09,2026-11-19 17:51
+RUNEUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+RSRUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+RVNUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SCRUSDT,not_trading_at_start,,,0,first candle 2024-10-11,2026-11-19 17:51
+SCRTUSDT,not_trading_at_start,,,0,first candle 2022-01-21,2026-11-19 17:51
+SANTOSUSDT,not_trading_at_start,,,0,first candle 2021-12-01,2026-11-19 17:51
+SAPIENUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SANDUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SENTUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SECZBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SEIUSDT,not_trading_at_start,,,0,first candle 2023-08-15,2026-11-19 17:51
+SHAZBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SHELLUSDT,not_trading_at_start,,,0,first candle 2025-02-27,2026-11-19 17:51
+SCUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SIGNUSDT,not_trading_at_start,,,0,first candle 2025-04-28,2026-11-19 17:51
+SFPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SKDDBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SKHYBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SKYUSDT,not_trading_at_start,,,0,first candle 2025-09-17,2026-11-19 17:51
+SKUUBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SMCIBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SLFUSDT,not_trading_at_start,,,0,first candle 2024-08-30,2026-11-19 17:51
+SMHBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SKLUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SHIBUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SNXXBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SNDKBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SOLVUSDT,not_trading_at_start,,,0,first candle 2025-01-17,2026-11-19 17:51
+SNTUSDT,not_trading_at_start,,,0,first candle 2023-05-19,2026-11-19 17:51
+SLPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SOMIUSDT,not_trading_at_start,,,0,first candle 2025-09-02,2026-11-19 17:51
+SOLUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SNXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SOXSBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SOPHUSDT,not_trading_at_start,,,0,first candle 2025-05-28,2026-11-19 17:51
+SPCXBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SOXLBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SPELLUSDT,not_trading_at_start,,,0,first candle 2021-12-24,2026-11-19 17:51
+SPYBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SPKUSDT,not_trading_at_start,,,0,first candle 2025-06-17,2026-11-19 17:51
+SQQQBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SRMUSDT,ok,2021-06-30,2022-11-28,517,,2026-11-19 17:51
+SSVUSDT,not_trading_at_start,,,0,first candle 2023-02-24,2026-11-19 17:51
+STEEMUSDT,not_trading_at_start,,,0,first candle 2022-04-22,2026-11-19 17:51
+STGUSDT,not_trading_at_start,,,0,first candle 2022-08-19,2026-11-19 17:51
+STORMUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+STOUSDT,not_trading_at_start,,,0,first candle 2025-05-02,2026-11-19 17:51
+STRATUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+STMXUSDT,ok,2021-06-30,2025-02-24,1336,,2026-11-19 17:51
+STRKUSDT,not_trading_at_start,,,0,first candle 2024-02-20,2026-11-19 17:51
+STORJUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+STXBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+SUIUSDT,not_trading_at_start,,,0,first candle 2023-05-03,2026-11-19 17:51
+STRAXUSDT,ok,2021-06-30,2025-10-31,1578,,2026-11-19 17:51
+SUSDT,not_trading_at_start,,,0,first candle 2025-01-16,2026-11-19 17:51
+STXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SUNUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+STPTUSDT,ok,2021-06-30,2025-05-19,1420,,2026-11-19 17:51
+SUPERUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SXTUSDT,not_trading_at_start,,,0,first candle 2025-05-08,2026-11-19 17:51
+SUSHIUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+SYRUPUSDT,not_trading_at_start,,,0,first candle 2025-05-06,2026-11-19 17:51
+SYNUSDT,not_trading_at_start,,,0,first candle 2023-02-22,2026-11-19 17:51
+TAOUSDT,not_trading_at_start,,,0,first candle 2024-04-11,2026-11-19 17:51
+TCTUSDT,ok,2021-06-30,2022-10-24,482,,2026-11-19 17:51
+SXPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+THEUSDT,not_trading_at_start,,,0,first candle 2024-11-27,2026-11-19 17:51
+TIAUSDT,not_trading_at_start,,,0,first candle 2023-10-31,2026-11-19 17:51
+SYSUSDT,not_trading_at_start,,,0,first candle 2021-09-24,2026-11-19 17:51
+TFUELUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TMFBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+TNSRUSDT,not_trading_at_start,,,0,first candle 2024-04-08,2026-11-19 17:51
+TOMOUSDT,ok,2021-06-30,2023-11-20,874,,2026-11-19 17:51
+TKOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TONUSDT,not_trading_at_start,,,0,first candle 2024-08-08,2026-11-19 17:51
+TORNUSDT,ok,2021-06-30,2022-12-27,546,,2026-11-19 17:51
+TOWNSUSDT,not_trading_at_start,,,0,first candle 2025-08-05,2026-11-19 17:51
+TQQQBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+TLMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TREEUSDT,not_trading_at_start,,,0,first candle 2025-07-29,2026-11-19 17:51
+TRIBEUSDT,not_trading_at_start,,,0,first candle 2021-08-24,2026-11-19 17:51
+TRBUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TRUMPUSDT,not_trading_at_start,,,0,first candle 2025-01-19,2026-11-19 17:51
+TSLABUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+THETAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TSMBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+TRUUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TSTUSDT,not_trading_at_start,,,0,first candle 2025-02-09,2026-11-19 17:51
+TURBOUSDT,not_trading_at_start,,,0,first candle 2024-09-16,2026-11-19 17:51
+TURTLEUSDT,not_trading_at_start,,,0,first candle 2025-10-22,2026-11-19 17:51
+TROYUSDT,ok,2021-06-30,2025-04-16,1387,,2026-11-19 17:51
+TRXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+TUTUSDT,not_trading_at_start,,,0,first candle 2025-03-27,2026-11-19 17:51
+TUSDT,not_trading_at_start,,,0,first candle 2022-02-25,2026-11-19 17:51
+TVKUSDT,not_trading_at_start,,,0,first candle 2021-08-06,2026-11-19 17:51
+UFTUSDT,not_trading_at_start,,,0,first candle 2023-03-17,2026-11-19 17:51
+USARBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+USDEBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+UNFIUSDT,ok,2021-06-30,2024-11-06,1226,,2026-11-19 17:51
+UNIUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+USUALUSDT,not_trading_at_start,,,0,first candle 2024-11-19,2026-11-19 17:51
+UMAUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+VANAUSDT,not_trading_at_start,,,0,first candle 2024-12-16,2026-11-19 17:51
+UUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+TWTUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+UVXYBUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+VANRYUSDT,not_trading_at_start,,,0,first candle 2023-12-01,2026-11-19 17:51
+VELODROMEUSDT,not_trading_at_start,,,0,first candle 2024-12-13,2026-11-19 17:51
+UTKUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:51
+VENUSDT,no_data_in_window,,,0,,2026-11-19 17:51
+VIBUSDT,not_trading_at_start,,,0,first candle 2023-02-24,2026-11-19 17:51
+VGXUSDT,not_trading_at_start,,,0,first candle 2021-11-22,2026-11-19 17:51
+VICUSDT,not_trading_at_start,,,0,first candle 2023-11-24,2026-11-19 17:51
+VIDTUSDT,not_trading_at_start,,,0,first candle 2021-09-09,2026-11-19 17:52
+VIRTUALUSDT,not_trading_at_start,,,0,first candle 2025-04-11,2026-11-19 17:52
+VOXELUSDT,not_trading_at_start,,,0,first candle 2021-12-14,2026-11-19 17:52
+VSTBUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+WALUSDT,not_trading_at_start,,,0,first candle 2025-10-10,2026-11-19 17:52
+WAXPUSDT,not_trading_at_start,,,0,first candle 2021-08-23,2026-11-19 17:52
+VETUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+VTHOUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+WANUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+WDCBUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+VITEUSDT,ok,2021-06-30,2025-02-24,1336,,2026-11-19 17:52
+WCTUSDT,not_trading_at_start,,,0,first candle 2025-04-15,2026-11-19 17:52
+WAVESUSDT,ok,2021-06-30,2024-06-17,1084,,2026-11-19 17:52
+WENBUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+WIFUSDT,not_trading_at_start,,,0,first candle 2024-03-05,2026-11-19 17:52
+WLFIUSDT,not_trading_at_start,,,0,first candle 2025-09-01,2026-11-19 17:52
+WLDUSDT,not_trading_at_start,,,0,first candle 2023-07-24,2026-11-19 17:52
+WINUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+WNXMUSDT,ok,2021-06-30,2024-06-17,1084,,2026-11-19 17:52
+WOOUSDT,not_trading_at_start,,,0,first candle 2022-02-08,2026-11-19 17:52
+WTCUSDT,ok,2021-06-30,2023-12-07,891,,2026-11-19 17:52
+XAIUSDT,not_trading_at_start,,,0,first candle 2024-01-09,2026-11-19 17:52
+WUSDT,not_trading_at_start,,,0,first candle 2024-04-03,2026-11-19 17:52
+WINGUSDT,ok,2021-06-30,2025-05-02,1403,,2026-11-19 17:52
+XECUSDT,not_trading_at_start,,,0,first candle 2021-09-03,2026-11-19 17:52
+WRXUSDT,ok,2021-06-30,2024-12-25,1275,,2026-11-19 17:52
+XMRUSDT,ok,2021-06-30,2024-02-20,966,,2026-11-19 17:52
+XEMUSDT,ok,2021-06-30,2024-06-17,1084,,2026-11-19 17:52
+XPLUSDT,not_trading_at_start,,,0,first candle 2025-09-25,2026-11-19 17:52
+XNOUSDT,not_trading_at_start,,,0,first candle 2022-01-28,2026-11-19 17:52
+XLMUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+XRPUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+XZCUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+YBUSDT,not_trading_at_start,,,0,first candle 2025-10-15,2026-11-19 17:52
+XTZUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+YFIIUSDT,ok,2021-06-30,2023-08-22,784,,2026-11-19 17:52
+XVGUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+XVSUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+ZBTUSDT,not_trading_at_start,,,0,first candle 2025-10-17,2026-11-19 17:52
+ZAMAUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+YGGUSDT,not_trading_at_start,,,0,first candle 2021-09-24,2026-11-19 17:52
+ZKPUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+ZKCUSDT,not_trading_at_start,,,0,first candle 2025-09-15,2026-11-19 17:52
+YFIUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+ZENUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+ZMBUSDT,no_data_in_window,,,0,,2026-11-19 17:52
+ZKUSDT,not_trading_at_start,,,0,first candle 2024-06-17,2026-11-19 17:52
+ZROUSDT,not_trading_at_start,,,0,first candle 2024-06-20,2026-11-19 17:52
+ZECUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+币安人生USDT,no_data_in_window,,,0,,2026-11-19 17:52
+牛来USDT,no_data_in_window,,,0,,2026-11-19 17:52
+ZILUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
+ZRXUSDT,ok,2021-06-30,2025-10-31,1585,,2026-11-19 17:52
