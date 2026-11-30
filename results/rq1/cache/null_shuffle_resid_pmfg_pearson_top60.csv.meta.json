@@ -1,0 +1,12 @@
+{
+ "model": "shuffle",
+ "seed": 2026,
+ "with_pmfg": true,
+ "louvain_runs": 20,
+ "shape": [
+  1584,
+  60
+ ],
+ "data": "094d4eeae485",
+ "version": 3
+}

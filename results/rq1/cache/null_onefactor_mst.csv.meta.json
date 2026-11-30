@@ -1,0 +1,14 @@
+{
+ "model": "one_factor",
+ "seed": 2026,
+ "with_pmfg": false,
+ "louvain_runs": 20,
+ "shape": [
+  1584,
+  70
+ ],
+ "data": "c784eea7d296",
+ "version": 3,
+ "labels": "ebc657c3c960",
+ "relabellings": 200
+}
